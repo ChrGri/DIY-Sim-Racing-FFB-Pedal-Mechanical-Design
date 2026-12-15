@@ -20,10 +20,10 @@ Print settings can be found [here](../../MechanicalDesign_11_20215/Build/Build_I
 | Upper loadcell arm adapter | TPE 83A | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | [Loadcell to pedal arm](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#loadcell-to-pedal-arm) |
 | Lower loadcell arm adapter | TPE 83A | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | [Loadcell arm to sled](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#loadcell-arm-to-sled) |
 | 3060 adapter plate | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/3060_adapter/JKK60_to_3060_adapter.stl) | [Mount rail to 3060 profile](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#mount-rail-to-3060-profile) |
-| Rail side cover (left) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/Cover_left.stl) | [Rail side covers](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
-| Rail side cover (right) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/Cover_right.stl) | [Rail side covers](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
+| Rail cover (one part, folded) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailCladding_fold.stl) | [Rail cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
 | 3060 end cover | PETG‑CF | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/3060EndCover/3060_cover.stl) | [Attach 3060 cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-3060-cover) |
 | PCB spacer | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/PCBSpacer.stl) | [Attach PCB](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb) |
+| Heel rest (optional) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/HeelRest/HeelRest.stl) | |
 | PCB V8 case | PETG‑CF | 1 | [STL](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | [Attach PCB](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb) |
 
 <a id="servo-rail-profile-and-bearings"></a>
@@ -57,7 +57,8 @@ Buy either the hardware bundle (**option A**) or the servo, rail and coupler sep
 ### 🔩 Screws, Nuts and Washers
 | Part | Info | Quantity | Primary link | Secondary link | Used in |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| M2.5×6 mm countersunk screw | | 4 | [link](https://amzn.to/3MEZUyP) | [link](https://s.click.aliexpress.com/e/_c3uZ3z3F) | [Rail side covers](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
+| M2.5×6 mm countersunk screw | | 4 | [link](https://amzn.to/3MEZUyP) | [link](https://s.click.aliexpress.com/e/_c3uZ3z3F) | [Rail cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
+| M4×6 mm countersunk screw | 90° head | 4 | | | [Rail cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
 | M4×16 mm cylinder head screw | | 4 | [link](https://amzn.to/4q5GSQA) | [link](https://s.click.aliexpress.com/e/_c3bxyxud) | [Attach servo to rail](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-servo-to-rail) |
 | M3×15 mm cylinder head screw | | 2 | | | [Attach PCB](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb) |
 | M5×20 mm cylinder head screw | | 4 | [link](https://amzn.to/4j8jHD6) | [link](https://s.click.aliexpress.com/e/_c41gbyuD) | [Mount rail to 3060 profile](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#mount-rail-to-3060-profile) |

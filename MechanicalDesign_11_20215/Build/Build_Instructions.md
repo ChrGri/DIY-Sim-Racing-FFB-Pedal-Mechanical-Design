@@ -40,6 +40,8 @@ A statics and FEA analysis of the pedal arm (support forces, bending moment, str
 | [`CAD/DiyPedalAssemblyV3_BuildManual.sc`](CAD/DiyPedalAssemblyV3_BuildManual.sc) | SolidCraft assembly used for the renders in this guide, including all screws and nuts |
 | [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of the pedal assembly |
 | [`CAD/DiyPedalAssemblyV3_dilatation v20.f3z`](CAD/DiyPedalAssemblyV3_dilatation%20v20.f3z) | Fusion 360 source of the pedal assembly |
+| [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Rail cover, flat as printed |
+| [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
 | [`STL/`](STL/) | All printed parts, sorted into one folder per part |
 
 ---
@@ -69,12 +71,12 @@ A statics and FEA analysis of the pedal arm (support forces, bending moment, str
 | Load cell arm, front | [`Loadcell-Arm-Front.stl`](STL/LoadcellArm/Loadcell-Arm-Front.stl) | PETG‑CF | 1 |
 | Load cell arm, back | [`Loadcell-Arm-Back.stl`](STL/LoadcellArm/Loadcell-Arm-Back.stl) | PETG‑CF | 1 |
 | Rail adapter plate | [`JKK60_to_3060_adapter.stl`](STL/3060_adapter/JKK60_to_3060_adapter.stl) | PETG‑CF | 1 |
-| Rail side cover, left | [`Cover_left.stl`](STL/RailCover/Cover_left.stl) | PETG‑CF | 1 |
-| Rail side cover, right | [`Cover_right.stl`](STL/RailCover/Cover_right.stl) | PETG‑CF | 1 |
+| Rail cover (one part, folded) | [`RailCladding_fold.stl`](STL/RailCover/RailCladding_fold.stl) | PETG‑CF | 1 |
 | Extrusion end cover | [`3060_cover.stl`](STL/3060EndCover/3060_cover.stl) | PETG‑CF | 2 |
 | Upper load cell arm adapter | [`8mmUpperAdapter v4.stl`](STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | TPE 83A | 2 |
 | Lower load cell arm adapter | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
 | PCB spacer | [`PCBSpacer.stl`](STL/RailCover/PCBSpacer.stl) | PETG‑CF | 1 |
+| Heel rest (optional) | [`HeelRest.stl`](STL/HeelRest/HeelRest.stl) | PETG‑CF | 1 |
 | PCB V8 case | [`PCB_Case_V8.stl`](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | PETG‑CF | 1 |
 
 ---
@@ -121,6 +123,7 @@ Also needed:
 | Screw bearing JS695-13-5C3L8M6 | 2 | Step 8 |
 | M6×12×1.6 flat washer | 2 | Step 8 |
 | M3×15 cylinder head screw | 2 | Step 12 |
+| M4×6 countersunk screw | 4 | Step 10 |
 
 ---
 
@@ -385,6 +388,9 @@ The stack from the outside to the inside is **screw bearing → pedal arm → wa
 | `8mmLowerAdapter` (TPE, printed) | 2 |
 | M5×25 cylinder head screw | 4 |
 
+> [!IMPORTANT]
+> Fit the [rail cover](#rail-side-covers) (step 10) **before** this step. Its opening goes over the sled from above, which is no longer possible once the load cell arm is mounted.
+
 1. Push one lower adapter onto each side of the lower M8 rod of the load cell arm.
 2. Turn the coupler by hand until the sled sits below the adapters.
 3. Put the adapters on the sled. Each adapter sits on two threaded holes of the sled.
@@ -398,20 +404,27 @@ The stack from the outside to the inside is **screw bearing → pedal arm → wa
 ---
 
 <a id="rail-side-covers"></a>
-## Step 10 — Rail Side Covers
+## Step 10 — Rail Cover
 
-<img src="Images/build/step10a.png" alt="Step 10: rail side cover and M2.5 screws" width="60%">
+> [!IMPORTANT]
+> Do this step **before** step 9. The cover goes over the sled from above.
+
+<img src="Images/build/step10a.png" alt="Step 10: folded rail cover above the rail, with M4 and M2.5 screws" width="49%"> <img src="Images/build/step10b.png" alt="Step 10: rail cover as printed, flat with the honeycomb facing up" width="49%">
 
 | Parts | Qty |
 | :--- | :---: |
-| `Cover_left` (printed) | 1 |
-| `Cover_right` (printed) | 1 |
+| `RailCladding_fold` (printed) | 1 |
+| M4×6 countersunk screw | 4 |
 | M2.5×6 countersunk screw | 4 |
 
-1. Hold one cover against each side of the rail.
-2. Screw two M2.5×6 countersunk screws through each cover into the threaded holes in the side of the rail.
+The cover is printed flat as one part, with the honeycomb facing up (right picture). It needs a print bed of at least 220 × 165 mm. The two grooves on the underside are the hinges.
 
-The picture shows the left cover. The right cover is fitted in the same way.
+1. Fold both sides down along the grooves, away from the honeycomb, until they are at 90° to the top. Bend slowly, the hinge is only 0.4 mm thick. If the material is brittle, warm the hinge first.
+2. Put the cover over the rail from above. The sled sits in the large opening.
+3. Screw the four M4×6 countersunk screws through the top into the threaded holes of the rail end blocks.
+4. Screw two M2.5×6 countersunk screws through each side into the threaded holes in the side of the rail.
+
+The pictures below show an older version with two separate side covers.
 
 **Real build:**
 
@@ -443,7 +456,7 @@ Push one cover onto each end of the extrusion.
 | PCB V8 case (printed) | 1 |
 | M3×15 cylinder head screw | 2 |
 
-The PCB V8 is mounted on the rail side cover with the PCB spacer. The electronics assembly is described in the [PCB V8 guide](../../Soldering_V8).
+The PCB V8 is mounted on the side of the rail cover with the PCB spacer. The electronics assembly is described in the [PCB V8 guide](../../Soldering_V8).
 
 The PCB V8 case covers the PCB on the rail. It has slots for screwdriver access to the screw terminals, an opening for the USB port and a hole for the status LED. The CAD model can be found [here](../../CAD/JKK_rail_chris/KK60_Cover_PCB_V8.solidcraft) ([STEP](../../CAD/JKK_rail_chris/PCB_Case_V8.step)).
 
