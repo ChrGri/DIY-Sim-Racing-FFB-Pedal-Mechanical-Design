@@ -91,14 +91,15 @@ A statics and FEA analysis of the pedal arm (support forces, bending moment, str
 ## 🔩 Screws, Nuts and Hardware
 
 <p align="center">
-  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20, M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut" width="100%">
+  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x20, M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut" width="100%">
 </p>
 
 From left to right in the picture:
 
 | Part | Qty | Step |
 | :--- | :---: | :--- |
-| M5×20 cylinder head screw | 10 | 4× Step 3, 6× Step 5 |
+| M5×20 countersunk screw | 6 | Step 5 |
+| M5×20 cylinder head screw | 4 | Step 3 |
 | M5×25 cylinder head screw | 4 | Step 9 |
 | M5×30 cylinder head screw | 2 | Step 6 |
 | M5×40 cylinder head screw | 4 | Step 7 |
@@ -284,12 +285,12 @@ The heads end flush with the surface and the tips end at the back of the arm.
 | :--- | :---: |
 | `Faceplate` (printed) | 1 |
 | `SideGuard` (printed) | 2 |
-| M5×20 cylinder head screw | 6 |
+| M5×20 countersunk screw | 6 |
 
-1. Hold one side guard against each side of the faceplate.
-2. Screw three M5×20 screws through each guard into the faceplate. The screws cut their own thread, so stop as soon as they are firm.
+1. Hold one side guard against each side of the faceplate, with the countersinks facing outwards. Both guards are the same part.
+2. Screw three M5×20 countersunk screws through each guard into the faceplate. The screws cut their own thread, so stop as soon as they are firm and the heads sit flush.
 
-**Real build:**
+**Real build** (with the earlier side guards and cylinder head screws):
 
 <img src="Images/DSC00224.JPG" alt="Step 5: real build" width="49%"> <img src="Images/DSC00225.JPG" alt="Step 5: real build" width="49%">
 
