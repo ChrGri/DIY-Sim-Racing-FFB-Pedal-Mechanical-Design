@@ -68,11 +68,11 @@ The honeycomb cells have sloped walls and a flat floor and print without support
 * **Pedal arm:** turns on two screw bearings at the front of the extrusion.
 * **Faceplate:** screwed to the top of the pedal arm, with a side guard on each side.
 * **Heel rest (optional):** screwed to the front of the pedal arm, below the faceplate.
-* **Load cell arm:** a DYLY-107 load cell between two printed arm halves, with a 608 bearing at each end. It connects the pedal arm to the sled of the rail.
+* **Load cell arm:** a DYLY-107 load cell between two printed arm halves, with two 608 bearings at each end. It connects the pedal arm to the sled of the rail.
 * **Load cell arm adapters:** four parts printed from TPE hold the M8 rods of the load cell arm. They absorb noise and vibration.
 
 > [!TIP]
-> "Front" in this guide is the end of the extrusion with the pedal arm. "Rear" is the opposite end. In the renders, **orange** parts are printed from PETG‑CF, **teal** parts are printed from TPE, **brass** parts are spring nuts and **steel** parts are screws, rods and washers. The screws and nuts are simplified models. The studio pictures at the top use black and orange as an example. Print the parts in any color you like.
+> "Front" in this guide is the end of the extrusion with the pedal arm. "Rear" is the opposite end. In the renders, **yellow** parts are printed from PETG‑CF, **teal** parts are printed from TPE, **red** parts are spring nuts and **steel** parts are screws, rods and washers. The screws and nuts are simplified models. The studio pictures at the top use black and yellow as an example. Print the parts in any color you like.
 
 ---
 
@@ -89,7 +89,7 @@ The honeycomb cells have sloped walls and a flat floor and print without support
 | Rail cover (one part, folded) | [`RailCladding_fold.stl`](STL/RailCover/RailCladding_fold.stl) | PETG‑CF | 1 |
 | Extrusion end cover | [`3060_cover.stl`](STL/3060EndCover/3060_cover.stl) | PETG‑CF | 2 |
 | Upper load cell arm adapter | [`8mmUpperAdapter v4.stl`](STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | TPE 83A | 2 |
-| Lower load cell arm adapter | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
+| Lower load cell arm adapter (left + right, both in one file) | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
 | PCB spacer | [`PCBSpacer.stl`](STL/RailCover/PCBSpacer.stl) | PETG‑CF | 2 |
 | Heel rest (optional) | [`HeelRest.stl`](STL/HeelRest/HeelRest.stl) | PETG‑CF | 1 |
 | PCB V8 case | [`PCB_Case_V8.stl`](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | PETG‑CF | 1 |
@@ -134,7 +134,7 @@ Also needed:
 | :--- | :---: | :--- |
 | M8×16 cylinder head screw | 2 | Step 1 |
 | M8×45 threaded rod | 2 | Step 1 |
-| 608‑ZZ bearing | 2 | Step 1 |
+| 608‑ZZ bearing | 4 | Step 1 |
 | PTFE tape | 1 | Step 1 |
 | Screw bearing JS695-13-5C3L8M6 | 2 | Step 8 |
 | M6×12×1.6 flat washer | 2 | Step 8 |
@@ -162,15 +162,15 @@ Also needed:
 | `Loadcell-Arm-Front` (printed) | 1 |
 | `Loadcell-Arm-Back` (printed) | 1 |
 | M8×16 cylinder head screw | 2 |
-| 608‑ZZ bearing | 2 |
+| 608‑ZZ bearing | 4 |
 | M8×45 threaded rod | 2 |
 | PTFE tape | 1 |
 
 1. Put the load cell between the two arm halves.
 2. Reach through the window in each arm and push one M8×16 screw through the end of the arm. Screw it into the load cell.
-3. Press one 608 bearing into the round end of each arm until it stops on the shoulder inside. Both bearings go in from the side with the "DIY FFB Pedal" lettering.
-4. Wrap each M8 rod with PTFE tape where it will sit in the bearing. This removes the play between rod and bearing.
-5. Push one rod through each bearing. Centre the rod in the arm, so about 14.5 mm stick out on each side.
+3. Press two 608 bearings into the round end of each arm, one from each side, until they stop on the shoulder inside. The bearings sit flush with the sides of the arm.
+4. Wrap each M8 rod with PTFE tape where it will sit in the bearings. This removes the play between rod and bearings.
+5. Push one rod through the two bearings at each end. Centre the rod in the arm, so about 14.5 mm stick out on each side.
 
 **Real build:**
 
@@ -382,7 +382,7 @@ The stack from the outside to the inside is **screw bearing → pedal arm → wa
 3. Turn one M6 nut onto each thread by a few turns only. Leave a gap between washer and nut, so the edges of the slot fit in between.
 4. Turn the nuts so that they line up with the side slots of the extrusion.
 5. Slide the arm onto the front end of the extrusion, with the nuts running into the side slots (picture below).
-6. Move the arm until the pivot is 5 mm from the end of the extrusion.
+6. Move the arm until the center of the pivot is about 19 mm from the front end of the extrusion.
 7. Tighten both sides evenly. The pedal arm must swing freely without side play.
 
 <img src="Images/build/step08c.png" alt="Step 8: pedal arm with screw bearings, washers and nuts in front of the extrusion" width="60%">
@@ -431,7 +431,7 @@ The cover is printed flat as one part, with the honeycomb facing up (right pictu
 | `8mmLowerAdapter` (TPE, printed) | 2 |
 | M5×25 cylinder head screw | 4 |
 
-1. Push one lower adapter onto each side of the lower M8 rod of the load cell arm.
+1. Push one lower adapter onto each side of the lower M8 rod of the load cell arm. The two adapters are mirrored: the raised ring points to the bearing, and the curved slots sit in line with the load cell arm, one towards the arm and one on the far side of the rod.
 2. Swing the pedal arm until the adapters are above the sled, in the opening of the rail cover.
 3. Put the adapters on the sled. Each adapter sits on two threaded holes of the sled.
 4. Drop the four M5×25 screws into the adapters and screw them into the sled. The heads rest in the pockets in the top of the adapters.
