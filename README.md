@@ -11,6 +11,10 @@
 
 A force-feedback pedal is the next step after spring or damper based pedals. A high power servo on a linear rail moves the pedal, so you can change how it feels from your PC. This repository describes the mechanical design and the electronics of ChrGri's pedal.
 
+<p align="center">
+  <a href="MechanicalDesign_11_20215/Build/Build_Instructions.md"><img src="MechanicalDesign_11_20215/Build/Images/render/hero.jpg" alt="3D printed DIY FFB pedal" width="100%"></a>
+</p>
+
 > [!WARNING]
 > The FFB pedal is a robot and can be dangerous. Read the [Disclaimer & Safety](#disclaimer-safety) section before you start.
 
@@ -21,12 +25,30 @@ A force-feedback pedal is the next step after spring or damper based pedals. A h
 * **Adjustable feel:** Change braking pressure, response, travel, throttle weight or stiffness with a few clicks on your PC.
 * **Profiles per car:** Switch profiles between cars to give each vehicle its own pedal feel.
 * **Active effects:** Feel ABS, the kick of a gear change through the throttle or road bumps through the pedal.
-* **Proven mechanics:** JKK60 linear rail, DYLY-107 load cell and 3080 aluminium profile.
+* **Proven mechanics:** JKK60 linear rail, DYLY-107 load cell and 3060 aluminium profile.
 * **Simple electronics:** A small control PCB per pedal and one hardware brake resistor module for the whole rig.
 
 | Mechanical design | Electronics (PCB V8) |
 | :---: | :---: |
-| <img src="MechanicalDesign_11_20215/Build/Images/DiyPedalAssemblyV3_dilatation_v19.png" width="100%"> | <img src="Soldering_V8/img/pcb_v8_mounted_top.jpg" width="100%"> |
+| <img src="MechanicalDesign_11_20215/Build/Images/render/rear.jpg" alt="Pedal seen from the rear" width="100%"> | <img src="Soldering_V8/img/pcb_v8_mounted_top.jpg" width="100%"> |
+
+---
+
+## 🦶 Mechanical Design
+
+Nearly all structural parts are 3D printed. A linear rail with a servo sits on an aluminium profile and moves the pedal arm through a load cell. The [build instructions](MechanicalDesign_11_20215/Build/Build_Instructions.md) show every step with renders.
+
+| Rail cover | Heel rest | Side guards |
+| :---: | :---: | :---: |
+| <img src="MechanicalDesign_11_20215/Build/Images/render/cover.jpg" alt="Rail cover" width="100%"> | <img src="MechanicalDesign_11_20215/Build/Images/render/heel.jpg" alt="Heel rest" width="100%"> | <img src="MechanicalDesign_11_20215/Build/Images/render/guard.jpg" alt="Side guard" width="100%"> |
+| One part that prints flat and folds around the rail | Curved for the heel, optional | Honeycomb surface and flush screws |
+
+<p align="center">
+  <img src="MechanicalDesign_11_20215/Build/Images/render/explode.jpg" alt="Exploded view of the pedal" width="100%">
+</p>
+
+* **All files included:** [STL files](MechanicalDesign_11_20215/Build/STL), [CAD files](MechanicalDesign_11_20215/Build/CAD) and the [mechanical BOM](BOM/Mechanics/README.md).
+* **Stiff where it matters:** PETG‑CF for the structural parts, TPE in the load cell joints against noise and vibration.
 
 ---
 

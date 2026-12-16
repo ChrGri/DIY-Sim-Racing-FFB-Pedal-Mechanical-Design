@@ -3,10 +3,10 @@
 Step-by-step assembly of the 3D printed pedal, from the loose parts to the finished pedal. Each step adds one group of parts, and the renders show exactly where every screw and nut goes.
 
 <p align="center">
-  <img src="Images/build/overview.png" alt="Finished 3D printed FFB pedal" width="75%">
+  <img src="Images/render/hero.jpg" alt="Finished 3D printed FFB pedal, seen from the foot side" width="100%">
 </p>
 
-The pictures come from the CAD assembly. Exploded views show the order in which the parts go together, and section views show how a screw seats inside the parts. Photos of a real build follow at the end of the steps. Purchase links are in the [mechanical BOM](../../BOM/Mechanics/README.md).
+The pictures come from the CAD assembly. Exploded views show the order in which the parts go together, and section views show how a screw seats inside the parts. Photos of a real build follow at the end of the steps. They show an earlier version of the side guards and the rail covers and will be replaced. Purchase links are in the [mechanical BOM](../../BOM/Mechanics/README.md).
 
 > [!NOTE]
 > This guide is provided exclusively for scientific and educational purposes. It is not intended for commercial use. Building and using the device is at your own risk. No warranty is given for accuracy, completeness, or safety; illegal or dangerous applications are expressly not intended or recommended.
@@ -31,6 +31,19 @@ Create a mechanical design that takes into account the weaknesses of FDM 3D‑pr
 
 A statics and FEA analysis of the pedal arm (support forces, bending moment, stress plots and safety factors) is available [here](https://chrgri.github.io/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/pedal-arm-analysis.html). The source file is [docs/pedal-arm-analysis.html](../../docs/pedal-arm-analysis.html).
 
+### What is New in This Version
+
+| Rail cover in one part | Heel rest | Side guards |
+| :---: | :---: | :---: |
+| <img src="Images/render/cover.jpg" alt="Rail cover with honeycomb on the sides and the top" width="100%"> | <img src="Images/render/heel.jpg" alt="Heel rest with curved floor and back" width="100%"> | <img src="Images/render/guard.jpg" alt="Side guard with honeycomb and flush screws" width="100%"> |
+| Prints flat and folds around the rail. It covers the sides and the top. | Curved floor and back with large inner radii. Optional part. | Honeycomb on the outside, M5 countersunk screws with flush heads. |
+
+The honeycomb cells have sloped walls and a flat floor and print without support.
+
+<p align="center">
+  <img src="Images/render/explode.jpg" alt="Exploded view of the pedal" width="100%">
+</p>
+
 ---
 
 ## 📁 Design Files
@@ -50,14 +63,16 @@ A statics and FEA analysis of the pedal arm (support forces, bending moment, str
 
 * **Base:** one 3060 aluminium extrusion, 400 mm long. It lies flat with the 60 mm side up.
 * **Linear rail:** a KK60 rail on a printed adapter plate at the rear of the extrusion.
+* **Rail cover:** one printed part, folded around the rail.
 * **Servo:** an iSV57T on the front of the rail, connected to the spindle with a coupler.
 * **Pedal arm:** turns on two screw bearings at the front of the extrusion.
 * **Faceplate:** screwed to the top of the pedal arm, with a side guard on each side.
+* **Heel rest (optional):** screwed to the front of the pedal arm, below the faceplate.
 * **Load cell arm:** a DYLY-107 load cell between two printed arm halves, with a 608 bearing at each end. It connects the pedal arm to the sled of the rail.
 * **Load cell arm adapters:** four parts printed from TPE hold the M8 rods of the load cell arm. They absorb noise and vibration.
 
 > [!TIP]
-> "Front" in this guide is the end of the extrusion with the pedal arm. "Rear" is the opposite end. In the renders, **orange** parts are printed from PETG‑CF, **teal** parts are printed from TPE, **brass** parts are spring nuts and **steel** parts are screws, rods and washers. The screws and nuts are simplified models.
+> "Front" in this guide is the end of the extrusion with the pedal arm. "Rear" is the opposite end. In the renders, **orange** parts are printed from PETG‑CF, **teal** parts are printed from TPE, **brass** parts are spring nuts and **steel** parts are screws, rods and washers. The screws and nuts are simplified models. The studio pictures at the top use black and orange as an example. Print the parts in any color you like.
 
 ---
 
@@ -75,7 +90,7 @@ A statics and FEA analysis of the pedal arm (support forces, bending moment, str
 | Extrusion end cover | [`3060_cover.stl`](STL/3060EndCover/3060_cover.stl) | PETG‑CF | 2 |
 | Upper load cell arm adapter | [`8mmUpperAdapter v4.stl`](STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | TPE 83A | 2 |
 | Lower load cell arm adapter | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
-| PCB spacer | [`PCBSpacer.stl`](STL/RailCover/PCBSpacer.stl) | PETG‑CF | 1 |
+| PCB spacer | [`PCBSpacer.stl`](STL/RailCover/PCBSpacer.stl) | PETG‑CF | 2 |
 | Heel rest (optional) | [`HeelRest.stl`](STL/HeelRest/HeelRest.stl) | PETG‑CF | 1 |
 | PCB V8 case | [`PCB_Case_V8.stl`](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | PETG‑CF | 1 |
 
@@ -93,7 +108,7 @@ A statics and FEA analysis of the pedal arm (support forces, bending moment, str
 ## 🔩 Screws, Nuts and Hardware
 
 <p align="center">
-  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x20, M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut" width="100%">
+  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x20, M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut, M4x6 countersunk" width="100%">
 </p>
 
 From left to right in the picture:
@@ -102,15 +117,16 @@ From left to right in the picture:
 | :--- | :---: | :--- |
 | M5×20 countersunk screw | 6 | Step 5 |
 | M5×20 cylinder head screw | 4 | Step 3 |
-| M5×25 cylinder head screw | 4 | Step 9 |
+| M5×25 cylinder head screw | 4 | Step 10 |
 | M5×30 cylinder head screw | 2 | Step 6 |
 | M5×40 cylinder head screw | 4 | Step 7 |
 | M4×16 cylinder head screw | 4 | Step 2 |
 | Screw 3.5×30 | 6 | Step 4 |
 | Screw 3.5×20 | 2 | Step 4 |
-| M2.5×6 countersunk screw | 4 | Step 10 |
+| M2.5×6 countersunk screw | 4 | Step 9 |
 | 3030 M5 spring ball nut | 4 | Step 3 |
 | 3030 M6 spring ball nut | 2 | Step 8 |
+| M4×6 countersunk screw | 4 | Step 9 |
 
 Also needed:
 
@@ -123,7 +139,6 @@ Also needed:
 | Screw bearing JS695-13-5C3L8M6 | 2 | Step 8 |
 | M6×12×1.6 flat washer | 2 | Step 8 |
 | M3×15 cylinder head screw | 2 | Step 12 |
-| M4×6 countersunk screw | 4 | Step 10 |
 
 ---
 
@@ -213,7 +228,7 @@ Marker lines show later whether the coupler has slipped on a shaft. A slipping c
 
 <img src="Images/build/step02f.png" alt="Mark 2 visible through the window of the rail, mark 1 hidden behind the flange" width="60%">
 
-To check the coupler later:
+To check the coupler later (with the [rail cover](#rail-side-covers) mounted, first remove its screws and lift it at the servo end until the window is visible):
 
 1. Turn the spindle until mark 2 appears in the window, and check that the line is straight.
 2. Mark 1 is hidden behind the flange. If mark 2 is fine but the pedal position still drifts, take the motor off and check mark 1.
@@ -271,7 +286,7 @@ The screws run across the print layers to increase the strength of the arm. Its 
 2. Screw the two **3.5×20** screws into the lowest pair of holes, next to the pivot holes.
 3. Screw the six **3.5×30** screws into the other holes.
 
-The heads end flush with the surface and the tips end at the back of the arm.
+The heads end flush with the surface and the tips end at the back of the arm. If you use the [heel rest](#heel-rest), four of the 3.5×30 screws are used again in step 13.
 
 **Real build:**
 
@@ -378,44 +393,20 @@ The stack from the outside to the inside is **screw bearing → pedal arm → wa
 
 ---
 
-<a id="loadcell-arm-to-sled"></a>
-## Step 9 — Load Cell Arm to Sled
-
-<img src="Images/build/step09a.png" alt="Step 9: lower adapters and M5x25 screws above the sled" width="60%">
-
-| Parts | Qty |
-| :--- | :---: |
-| `8mmLowerAdapter` (TPE, printed) | 2 |
-| M5×25 cylinder head screw | 4 |
-
-> [!IMPORTANT]
-> Fit the [rail cover](#rail-side-covers) (step 10) **before** this step. Its opening goes over the sled from above, which is no longer possible once the load cell arm is mounted.
-
-1. Push one lower adapter onto each side of the lower M8 rod of the load cell arm.
-2. Turn the coupler by hand until the sled sits below the adapters.
-3. Put the adapters on the sled. Each adapter sits on two threaded holes of the sled.
-4. Drop the four M5×25 screws into the adapters and screw them into the sled. The heads rest in the pockets in the top of the adapters.
-5. Turn the coupler by hand. The pedal must follow the sled over the full travel without binding.
-
-**Real build:**
-
-<img src="Images/DSC00238.JPG" alt="Step 9: real build" width="49%"> <img src="Images/DSC00240.JPG" alt="Step 9: real build" width="49%">
-
----
-
 <a id="rail-side-covers"></a>
-## Step 10 — Rail Cover
+## Step 9 — Rail Cover
 
-> [!IMPORTANT]
-> Do this step **before** step 9. The cover goes over the sled from above.
-
-<img src="Images/build/step10a.png" alt="Step 10: folded rail cover above the rail, with M4 and M2.5 screws" width="49%"> <img src="Images/build/step10b.png" alt="Step 10: rail cover as printed, flat with the honeycomb facing up" width="49%">
+<img src="Images/build/step09a.png" alt="Step 9: folded rail cover above the rail, with M4 and M2.5 screws" width="49%"> <img src="Images/render/flat.jpg" alt="Step 9: rail cover as printed, flat with the honeycomb facing up" width="49%">
 
 | Parts | Qty |
 | :--- | :---: |
 | `RailCladding_fold` (printed) | 1 |
 | M4×6 countersunk screw | 4 |
 | M2.5×6 countersunk screw | 4 |
+
+> [!IMPORTANT]
+> * Fit the cover **before** the load cell arm is mounted on the sled in [step 10](#loadcell-arm-to-sled). It goes over the sled from above.
+> * The cover closes the window above the coupler. Check that the coupler is tight, both [marks](#mark-the-coupler) are drawn and the sled sits in the middle of the rail.
 
 The cover is printed flat as one part, with the honeycomb facing up (right picture). It needs a print bed of at least 220 × 165 mm. The two grooves on the underside are the hinges.
 
@@ -424,11 +415,31 @@ The cover is printed flat as one part, with the honeycomb facing up (right pictu
 3. Screw the four M4×6 countersunk screws through the top into the threaded holes of the rail end blocks.
 4. Screw two M2.5×6 countersunk screws through each side into the threaded holes in the side of the rail.
 
-The pictures below show an older version with two separate side covers.
+**Real build** (with the earlier two-part side covers):
+
+<img src="Images/DSC00241.JPG" alt="Step 9: real build" width="49%"> <img src="Images/DSC00242.JPG" alt="Step 9: real build" width="49%">
+
+---
+
+<a id="loadcell-arm-to-sled"></a>
+## Step 10 — Load Cell Arm to Sled
+
+<img src="Images/build/step10a.png" alt="Step 10: lower adapters and M5x25 screws above the sled, with the rail cover in place" width="60%">
+
+| Parts | Qty |
+| :--- | :---: |
+| `8mmLowerAdapter` (TPE, printed) | 2 |
+| M5×25 cylinder head screw | 4 |
+
+1. Push one lower adapter onto each side of the lower M8 rod of the load cell arm.
+2. Swing the pedal arm until the adapters are above the sled, in the opening of the rail cover.
+3. Put the adapters on the sled. Each adapter sits on two threaded holes of the sled.
+4. Drop the four M5×25 screws into the adapters and screw them into the sled. The heads rest in the pockets in the top of the adapters.
+5. Push the pedal slowly by hand. The sled and the spindle move along, so this takes some force. The pedal must move over the full travel without binding.
 
 **Real build:**
 
-<img src="Images/DSC00241.JPG" alt="Step 10: real build" width="49%"> <img src="Images/DSC00242.JPG" alt="Step 10: real build" width="49%">
+<img src="Images/DSC00238.JPG" alt="Step 10: real build" width="49%"> <img src="Images/DSC00240.JPG" alt="Step 10: real build" width="49%">
 
 ---
 
@@ -448,11 +459,11 @@ Push one cover onto each end of the extrusion.
 <a id="attach-pcb"></a>
 ## Step 12 — PCB
 
-<img src="Images/PCB_Case_V8_render_rail.png" alt="Step 12: PCB V8 case on the rail" width="49%"> <img src="Images/PCB_Case_V8_render_closeup.png" alt="Step 12: PCB V8 case close-up" width="49%">
+<img src="Images/build/step12a.png" alt="Step 12: spacers, PCB V8 and case in front of the rail cover" width="49%"> <img src="Images/render/pcb.jpg" alt="Step 12: PCB V8 case mounted on the rail cover" width="49%">
 
 | Parts | Qty |
 | :--- | :---: |
-| `PCBSpacer` (printed) | 1 |
+| `PCBSpacer` (printed) | 2 |
 | PCB V8 case (printed) | 1 |
 | M3×15 cylinder head screw | 2 |
 
@@ -461,5 +472,27 @@ The PCB V8 is mounted on the side of the rail cover with the PCB spacer. The ele
 The PCB V8 case covers the PCB on the rail. It has slots for screwdriver access to the screw terminals, an opening for the USB port and a hole for the status LED. The CAD model can be found [here](../../CAD/JKK_rail_chris/KK60_Cover_PCB_V8.solidcraft) ([STEP](../../CAD/JKK_rail_chris/PCB_Case_V8.step)).
 
 <img src="../../Soldering_V8/img/pcb_v8_mounted_top.jpg" alt="Step 12: PCB V8 mounted on the rail" width="49%">
+
+---
+
+<a id="heel-rest"></a>
+## Step 13 — Heel Rest (Optional)
+
+<img src="Images/build/step13a.png" alt="Step 13: heel rest and four screws in front of the pedal arm" width="49%"> <img src="Images/build/step13b.png" alt="Step 13: finished pedal with heel rest" width="49%">
+
+| Parts | Qty |
+| :--- | :---: |
+| `HeelRest` (printed) | 1 |
+| Screw 3.5×30 (from Step 4) | 4 |
+
+The heel rest is screwed to the two middle pairs of holes in the legs of the pedal arm. It uses the screws that are already there.
+
+1. Check that the front extrusion end cover from step 11 is in place. It cannot be fitted later.
+2. Remove the four 3.5×30 screws below the opening of the pedal arm. The upper pair and the two 3.5×20 screws at the bottom stay in.
+3. Hold the heel rest against the front of the pedal arm. The end of the extrusion sits in the pocket at the back of the heel rest.
+4. Put the four screws through the round openings inside the heel rest and screw them into the same holes until they are firm.
+5. Move the pedal by hand over the full travel. The heel rest must not touch the extrusion.
+
+---
 
 The mechanical build is finished. Continue with the [electronics assembly](../../Soldering_V8) and the [software setup](../../FinalizingSoftware/README.md).
