@@ -51,8 +51,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Path | Content |
 | :--- | :--- |
 | [`CAD/DiyPedalAssemblyV3_BuildManual.sc`](CAD/DiyPedalAssemblyV3_BuildManual.sc) | SolidCraft assembly used for the renders in this guide, including all screws and nuts |
-| [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of the pedal assembly |
-| [`CAD/DiyPedalAssemblyV3_dilatation v20.f3z`](CAD/DiyPedalAssemblyV3_dilatation%20v20.f3z) | Fusion 360 source of the pedal assembly |
+| [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of this assembly for other CAD programs, without the PCB (see [PCB V8 STEP](../../Wiring/PcbV8/DiyFfbPedalPcbV8.step)) |
 | [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Rail cover, flat as printed |
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
 | [`STL/`](STL/) | All printed parts, sorted into one folder per part |
