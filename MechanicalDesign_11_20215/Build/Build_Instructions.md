@@ -38,7 +38,7 @@ A statics and FEA analysis of the pedal arm (support forces, bending moment, str
 | <img src="Images/render/cover.jpg" alt="Rail cover with honeycomb on the sides and the top" width="100%"> | <img src="Images/render/heel.jpg" alt="Heel rest with curved floor and back" width="100%"> | <img src="Images/render/guard.jpg" alt="Side guard with honeycomb and flush screws" width="100%"> |
 | Prints flat and folds around the rail. It covers the sides and the top. | Curved floor and back with large inner radii. Optional part. | Honeycomb on the outside, M5 countersunk screws with flush heads. |
 
-The honeycomb cells have sloped walls and a flat floor and print without support.
+The honeycomb cells have sloped walls and print without support. Above the coupler the cells in the rail cover are open, so the coupler stays visible.
 
 <p align="center">
   <img src="Images/render/explode.jpg" alt="Exploded view of the pedal" width="100%">
@@ -67,7 +67,7 @@ The honeycomb cells have sloped walls and a flat floor and print without support
 * **Servo:** an iSV57T on the front of the rail, connected to the spindle with a coupler.
 * **Pedal arm:** turns on two screw bearings at the front of the extrusion.
 * **Faceplate:** screwed to the top of the pedal arm, with a side guard on each side.
-* **Heel rest (optional):** screwed to the front of the pedal arm, below the faceplate.
+* **Heel rest (optional):** screwed to the front of the pedal arm, below the faceplate. It supports the heel and makes the pedal arm stiffer against twisting.
 * **Load cell arm:** a DYLY-107 load cell between two printed arm halves, with two 608 bearings at each end. It connects the pedal arm to the sled of the rail.
 * **Load cell arm adapters:** four parts printed from TPE hold the M8 rods of the load cell arm. They absorb noise and vibration.
 
@@ -108,7 +108,7 @@ The honeycomb cells have sloped walls and a flat floor and print without support
 ## 🔩 Screws, Nuts and Hardware
 
 <p align="center">
-  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x20, M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut, M4x6 countersunk" width="100%">
+  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x20, M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut" width="100%">
 </p>
 
 From left to right in the picture:
@@ -126,7 +126,6 @@ From left to right in the picture:
 | M2.5×6 countersunk screw | 4 | Step 9 |
 | 3030 M5 spring ball nut | 4 | Step 3 |
 | 3030 M6 spring ball nut | 2 | Step 8 |
-| M4×6 countersunk screw | 4 | Step 9 |
 
 Also needed:
 
@@ -228,11 +227,11 @@ Marker lines show later whether the coupler has slipped on a shaft. A slipping c
 
 <img src="Images/build/step02f.png" alt="Mark 2 visible through the window of the rail, mark 1 hidden behind the flange" width="60%">
 
-To check the coupler later (with the [rail cover](#rail-side-covers) mounted, first remove its screws and lift it at the servo end until the window is visible):
+To check the coupler later (with the [rail cover](#rail-side-covers) mounted, look through the honeycomb in its top):
 
 1. Turn the spindle until mark 2 appears in the window, and check that the line is straight.
 2. Mark 1 is hidden behind the flange. If mark 2 is fine but the pedal position still drifts, take the motor off and check mark 1.
-3. If a line has a step, loosen the clamp screw, align the line, and tighten the clamp screw again.
+3. If a line has a step, take the rail cover off, loosen the clamp screw, align the line, and tighten the clamp screw again.
 
 ---
 
@@ -396,24 +395,22 @@ The stack from the outside to the inside is **screw bearing → pedal arm → wa
 <a id="rail-side-covers"></a>
 ## Step 9 — Rail Cover
 
-<img src="Images/build/step09a.png" alt="Step 9: folded rail cover above the rail, with M4 and M2.5 screws" width="49%"> <img src="Images/render/flat.jpg" alt="Step 9: rail cover as printed, flat with the honeycomb facing up" width="49%">
+<img src="Images/build/step09a.png" alt="Step 9: folded rail cover above the rail, with M2.5 screws" width="49%"> <img src="Images/render/flat.jpg" alt="Step 9: rail cover as printed, flat with the honeycomb facing up" width="49%">
 
 | Parts | Qty |
 | :--- | :---: |
 | `RailCladding_fold` (printed) | 1 |
-| M4×6 countersunk screw | 4 |
 | M2.5×6 countersunk screw | 4 |
 
 > [!IMPORTANT]
 > * Fit the cover **before** the load cell arm is mounted on the sled in [step 10](#loadcell-arm-to-sled). It goes over the sled from above.
-> * The cover closes the window above the coupler. Check that the coupler is tight, both [marks](#mark-the-coupler) are drawn and the sled sits in the middle of the rail.
+> * The coupler stays visible through the honeycomb in the top, but it can no longer be reached. Check that the coupler is tight, both [marks](#mark-the-coupler) are drawn and the sled sits in the middle of the rail.
 
 The cover is printed flat as one part, with the honeycomb facing up (right picture). It needs a print bed of at least 220 × 165 mm. The two grooves on the underside are the hinges.
 
 1. Fold both sides down along the grooves, away from the honeycomb, until they are at 90° to the top. Bend slowly, the hinge is only 0.4 mm thick. If the material is brittle, warm the hinge first.
 2. Put the cover over the rail from above. The sled sits in the large opening.
-3. Screw the four M4×6 countersunk screws through the top into the threaded holes of the rail end blocks.
-4. Screw two M2.5×6 countersunk screws through each side into the threaded holes in the side of the rail.
+3. Screw two M2.5×6 countersunk screws through each side into the threaded holes in the side of the rail.
 
 **Real build** (with the earlier two-part side covers):
 
@@ -486,6 +483,11 @@ The PCB V8 case covers the PCB on the rail. It has slots for screwdriver access 
 | Screw 3.5×30 (from Step 4) | 4 |
 
 The heel rest is screwed to the two middle pairs of holes in the legs of the pedal arm. It uses the screws that are already there.
+
+It has two advantages:
+
+* **Comfort:** the curved floor and back support the heel.
+* **Less twisting:** the heel rest connects the two legs of the pedal arm, so the arm twists less when you press the faceplate off-center. A finite element comparison of the CAD parts gives about 40 % more torsional stiffness (calculated, not measured).
 
 1. Check that the front extrusion end cover from step 11 is in place. It cannot be fitted later.
 2. Remove the four 3.5×30 screws below the opening of the pedal arm. The upper pair and the two 3.5×20 screws at the bottom stay in.

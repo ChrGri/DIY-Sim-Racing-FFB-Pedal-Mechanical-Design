@@ -58,7 +58,6 @@ Buy either the hardware bundle (**option A**) or the servo, rail and coupler sep
 | Part | Info | Quantity | Primary link | Secondary link | Used in |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | M2.5×6 mm countersunk screw | | 4 | [link](https://amzn.to/3MEZUyP) | [link](https://s.click.aliexpress.com/e/_c3uZ3z3F) | [Rail cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
-| M4×6 mm countersunk screw | 90° head | 4 | | | [Rail cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
 | M4×16 mm cylinder head screw | | 4 | [link](https://amzn.to/4q5GSQA) | [link](https://s.click.aliexpress.com/e/_c3bxyxud) | [Attach servo to rail](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-servo-to-rail) |
 | M3×15 mm cylinder head screw | | 2 | | | [Attach PCB](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb) |
 | M5×20 mm cylinder head screw | | 4 | [link](https://amzn.to/4j8jHD6) | [link](https://s.click.aliexpress.com/e/_c41gbyuD) | [Mount rail to 3060 profile](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#mount-rail-to-3060-profile) |

@@ -41,7 +41,7 @@ Nearly all structural parts are 3D printed. A linear rail with a servo sits on a
 | Rail cover | Heel rest | Side guards |
 | :---: | :---: | :---: |
 | <img src="MechanicalDesign_11_20215/Build/Images/render/cover.jpg" alt="Rail cover" width="100%"> | <img src="MechanicalDesign_11_20215/Build/Images/render/heel.jpg" alt="Heel rest" width="100%"> | <img src="MechanicalDesign_11_20215/Build/Images/render/guard.jpg" alt="Side guard" width="100%"> |
-| One part that prints flat and folds around the rail | Curved for the heel, optional | Honeycomb surface and flush screws |
+| One part that prints flat and folds around the rail | Curved for the heel, stiffens the pedal arm against twisting, optional | Honeycomb surface and flush screws |
 
 <p align="center">
   <img src="MechanicalDesign_11_20215/Build/Images/render/explode.jpg" alt="Exploded view of the pedal" width="100%">
