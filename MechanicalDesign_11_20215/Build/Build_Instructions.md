@@ -54,6 +54,8 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of this assembly for other CAD programs, without the PCB (see [PCB V8 STEP](../../Wiring/PcbV8/DiyFfbPedalPcbV8.step)) |
 | [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Rail cover, flat as printed |
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
+| [`CAD/PsuCover_print.sc`](CAD/PsuCover_print.sc), [`.step`](CAD/PsuCover_print.step) | PSU cover, the three parts flat as printed |
+| [`CAD/PsuCover_assembly.sc`](CAD/PsuCover_assembly.sc) | PSU cover folded on the PSU, with the PSU, the extrusion and the mounting struts as placeholders |
 | [`STL/`](STL/) | All printed parts, sorted into one folder per part |
 
 ---
@@ -92,6 +94,9 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | PCB spacer | [`PCBSpacer.stl`](STL/RailCover/PCBSpacer.stl) | PETG‑CF | 2 |
 | Heel rest (optional) | [`HeelRest.stl`](STL/HeelRest/HeelRest.stl) | PETG‑CF | 1 |
 | PCB V8 case | [`PCB_Case_V8.stl`](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | PETG‑CF | 1 |
+| PSU cover, folding U (optional, one per PSU) | [`PsuCover_U_flat.stl`](STL/PsuCover/PsuCover_U_flat.stl) | PETG | 1 |
+| PSU cover, terminal end (optional) | [`PsuCover_TerminalEnd_flat.stl`](STL/PsuCover/PsuCover_TerminalEnd_flat.stl) | PETG | 1 |
+| PSU cover, fan end (optional) | [`PsuCover_FanEnd_flat.stl`](STL/PsuCover/PsuCover_FanEnd_flat.stl) | PETG | 1 |
 
 ---
 
@@ -493,6 +498,32 @@ It has two advantages:
 3. Hold the heel rest against the front of the pedal arm. The end of the extrusion sits in the pocket at the back of the heel rest.
 4. Put the four screws through the round openings inside the heel rest and screw them into the same holes until they are firm.
 5. Move the pedal by hand over the full travel. The heel rest must not touch the extrusion.
+
+---
+
+<a id="psu-cover"></a>
+## Step 14 — PSU Cover (Optional)
+
+| Parts | Qty |
+| :--- | :---: |
+| `PsuCover_U_flat` (printed) | 1 |
+| `PsuCover_TerminalEnd_flat` (printed) | 1 |
+| `PsuCover_FanEnd_flat` (printed) | 1 |
+| M4×8 countersunk screw (ISO 10642) | 4 |
+| M16×1.5 cable gland (for cables 4.5–10 mm) | 1 |
+
+The cover closes the Mean Well LRS-350 (215 × 115 × 30 mm) on the front, top, bottom and both ends. The back stays open, so the PSU keeps its own mounting struts on the back and can hang on the side of the extrusion as before. The honeycomb is open above the fan, at the vent slots and at the fan end. Around the 230 V terminals it is closed, and the terminal end has its own back wall.
+
+All three parts print flat with the honeycomb facing up and need no support. The U part folds on two thin hinges like the rail cover, the terminal end on one. The U part needs a print bed of at least 250 × 198 mm.
+
+1. Wire the PSU first: thread the mains cable through the cable gland and the pedal cables through the slot in the terminal end, then connect them to the terminals. Connect the earth wire of the mains cable to FG (terminal 3).
+2. Fold the terminal end into an L. Put it and the fan end against the ends of the PSU.
+3. Fold the U part around the PSU. The tongues of both ends go into the slots of the U part, the dovetails of the back wall into the notches at the back edge.
+4. Screw the four M4×8 countersunk screws through the top and bottom into the side threads of the PSU. They hold the cover and lock both ends.
+5. Mount the PSU with its struts as before.
+
+> [!WARNING]
+> The printed cover protects against touching the terminals, but it is not tested insulation. Always connect the protective earth and never open the cover while the PSU is plugged in.
 
 ---
 
