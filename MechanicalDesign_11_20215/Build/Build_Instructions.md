@@ -54,6 +54,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of this assembly for other CAD programs, without the PCB (see [PCB V8 STEP](../../Wiring/PcbV8/DiyFfbPedalPcbV8.step)) |
 | [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Rail cover, flat as printed |
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
+| [`CAD/HeelRestSpacer.sc`](CAD/HeelRestSpacer.sc), [`.step`](CAD/HeelRestSpacer.step) | Heel rest spacer, 10 mm (thickness is the parameter `HS_thickness`) |
 | [`CAD/PsuCover_print.sc`](CAD/PsuCover_print.sc), [`.step`](CAD/PsuCover_print.step) | PSU cover, the three parts flat as printed |
 | [`CAD/PsuCover_assembly.sc`](CAD/PsuCover_assembly.sc) | PSU cover folded on the PSU, with the PSU, the extrusion and the mounting struts as placeholders |
 | [`STL/`](STL/) | All printed parts, sorted into one folder per part |
@@ -93,6 +94,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Lower load cell arm adapter (left + right, both in one file) | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
 | PCB spacer | [`PCBSpacer.stl`](STL/RailCover/PCBSpacer.stl) | PETG‑CF | 2 |
 | Heel rest (optional) | [`HeelRest.stl`](STL/HeelRest/HeelRest.stl) | PETG‑CF | 1 |
+| Heel rest spacer (optional, stack to move the heel rest forward) | [`HeelRestSpacer.stl`](STL/HeelRest/HeelRestSpacer.stl) | PETG | as needed |
 | PCB V8 case | [`PCB_Case_V8.stl`](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | PETG‑CF | 1 |
 | PSU cover, folding U (optional, one per PSU) | [`PsuCover_U_flat.stl`](STL/PsuCover/PsuCover_U_flat.stl) | PETG | 1 |
 | PSU cover, terminal end (optional) | [`PsuCover_TerminalEnd_flat.stl`](STL/PsuCover/PsuCover_TerminalEnd_flat.stl) | PETG | 1 |
