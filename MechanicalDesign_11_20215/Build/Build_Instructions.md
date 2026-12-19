@@ -57,6 +57,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | [`CAD/HeelRestSpacer.sc`](CAD/HeelRestSpacer.sc), [`.step`](CAD/HeelRestSpacer.step) | Heel rest spacer, 10 mm (thickness is the parameter `HS_thickness`) |
 | [`CAD/PsuCover_print.sc`](CAD/PsuCover_print.sc), [`.step`](CAD/PsuCover_print.step) | PSU cover, the three parts flat as printed |
 | [`CAD/PsuCover_assembly.sc`](CAD/PsuCover_assembly.sc) | PSU cover folded on the PSU, with the PSU, the extrusion and the mounting struts as placeholders |
+| [`CAD/DriverCoverPcb.sc`](CAD/DriverCoverPcb.sc), [`.step`](CAD/DriverCoverPcb.step) | Servo driver cover with PCB V8 bay: top part, motor bracket and lid, in the position on the servo |
 | [`STL/`](STL/) | All printed parts, sorted into one folder per part |
 
 ---
@@ -99,6 +100,9 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | PSU cover, folding U (optional, one per PSU) | [`PsuCover_U_flat.stl`](STL/PsuCover/PsuCover_U_flat.stl) | PETG | 1 |
 | PSU cover, terminal end (optional) | [`PsuCover_TerminalEnd_flat.stl`](STL/PsuCover/PsuCover_TerminalEnd_flat.stl) | PETG | 1 |
 | PSU cover, fan end (optional) | [`PsuCover_FanEnd_flat.stl`](STL/PsuCover/PsuCover_FanEnd_flat.stl) | PETG | 1 |
+| Driver cover with PCB bay, top part (optional, replaces PCB V8 case and PCB spacers) | [`DriverCoverPcbTop.stl`](STL/DriverCover/DriverCoverPcbTop.stl) | PETG‑CF | 1 |
+| Driver cover, motor bracket (optional) | [`DriverCoverMotorBracket.stl`](STL/DriverCover/DriverCoverMotorBracket.stl) | PETG‑CF | 1 |
+| Driver cover, lid (optional) | [`DriverCoverPcbLid.stl`](STL/DriverCover/DriverCoverPcbLid.stl) | PETG‑CF | 1 |
 
 ---
 
@@ -526,6 +530,35 @@ All three parts print flat with the honeycomb facing up and need no support. The
 
 > [!WARNING]
 > The printed cover protects against touching the terminals, but it is not tested insulation. Always connect the protective earth and never open the cover while the PSU is plugged in.
+
+---
+
+<a id="driver-cover"></a>
+## Step 15 — Driver Cover with PCB Bay (Optional)
+
+| Parts | Qty |
+| :--- | :---: |
+| `DriverCoverPcbTop` (printed) | 1 |
+| `DriverCoverMotorBracket` (printed) | 1 |
+| `DriverCoverPcbLid` (printed) | 1 |
+| M3×16 countersunk screw (ISO 10642) | 1 |
+| M3×10 countersunk screw (ISO 10642) | 1 |
+
+The printed cover replaces the plastic cover and the lid of the servo driver. It has the same shape as the original cover, only longer, and the PCB V8 sits in the front part on top of the motor. With this cover the PCB V8 case and the PCB spacers from step 12 are not needed.
+
+The cover is printed in three parts:
+
+* **Top part:** prints with the floor on the bed. Only the two ledges that carry the lid may need support.
+* **Motor bracket:** prints with its front face on the bed.
+* **Lid:** prints with the top face on the bed.
+
+1. Remove the plastic cover and the lid of the servo driver. Keep all screws.
+2. Fit the motor bracket at the back of the motor and screw it in with the original screws.
+3. Put the top part on the motor and screw it in with the two original screws at the ends of the rails.
+4. Put the PCB V8 into the bay: the rear mounting hole goes onto the pin, the front hole lies on the dome.
+5. Lead the cables through the slots in the side wall to the screw terminals.
+6. Put the lid on. The cut-outs fit over the connectors of the driver.
+7. Screw the M3×16 screw through the lid and the PCB into the front dome. Screw the M3×10 screw into the rear dome.
 
 ---
 
