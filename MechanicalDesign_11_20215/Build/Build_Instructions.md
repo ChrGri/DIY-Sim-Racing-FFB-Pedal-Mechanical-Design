@@ -56,7 +56,8 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
 | [`CAD/HeelRestSpacer.sc`](CAD/HeelRestSpacer.sc), [`.step`](CAD/HeelRestSpacer.step) | Heel rest spacer, 10 mm (thickness is the parameter `HS_thickness`) |
 | [`CAD/PsuCover_print.sc`](CAD/PsuCover_print.sc), [`.step`](CAD/PsuCover_print.step) | PSU cover, the three parts flat as printed |
-| [`CAD/PsuCover_assembly.sc`](CAD/PsuCover_assembly.sc) | PSU cover folded on the PSU, with the PSU, the extrusion and the mounting struts as placeholders |
+| [`CAD/PsuCover_assembly.sc`](CAD/PsuCover_assembly.sc) | PSU cover folded on the PSU, with the PSU, the extrusion and the PSU holders as placeholders |
+| [`LRS_Holder.f3d`](../../CAD/PSU/LRS_Holder.f3d) | PSU holder (Fusion) |
 | [`CAD/DriverCoverPcb.sc`](CAD/DriverCoverPcb.sc), [`.step`](CAD/DriverCoverPcb.step) | Servo driver cover with PCB V8 bay: top part, motor bracket and lid, in the position on the servo |
 | [`STL/`](STL/) | All printed parts, sorted into one folder per part |
 
@@ -100,6 +101,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Foldable PSU cover, U part (optional, one per PSU) | [`PsuCover_U_flat.stl`](STL/PsuCover/PsuCover_U_flat.stl) | PETG | 1 |
 | Foldable PSU cover, terminal end (optional) | [`PsuCover_TerminalEnd_flat.stl`](STL/PsuCover/PsuCover_TerminalEnd_flat.stl) | PETG | 1 |
 | Foldable PSU cover, fan end (optional) | [`PsuCover_FanEnd_flat.stl`](STL/PsuCover/PsuCover_FanEnd_flat.stl) | PETG | 1 |
+| PSU holder (optional, two per PSU) | [`LRS_Holder.stl`](STL/PsuCover/LRS_Holder.stl) | PETG | 2 |
 | Driver cover with PCB bay, top part (optional, replaces PCB V8 case and PCB spacers) | [`DriverCoverPcbTop.stl`](STL/DriverCover/DriverCoverPcbTop.stl) | PETG‑CF | 1 |
 | Driver cover, motor bracket (optional) | [`DriverCoverMotorBracket.stl`](STL/DriverCover/DriverCoverMotorBracket.stl) | PETG‑CF | 1 |
 | Driver cover, lid (optional) | [`DriverCoverPcbLid.stl`](STL/DriverCover/DriverCoverPcbLid.stl) | PETG‑CF | 1 |
@@ -517,10 +519,13 @@ It has two advantages:
 | `PsuCover_U_flat` (printed) | 1 |
 | `PsuCover_TerminalEnd_flat` (printed) | 1 |
 | `PsuCover_FanEnd_flat` (printed) | 1 |
-| M4×8 countersunk screw (ISO 10642) | 4 |
+| [`LRS_Holder`](STL/PsuCover/LRS_Holder.stl) (printed) | 2 |
+| M4×8 countersunk screw (ISO 10642), for the cover | 4 |
+| M4×8 screw, for the holders | 4 |
+| M5×15 screw with nut for the extrusion slot, for the holders | 2 |
 | M16×1.5 cable gland (for cables 4.5–10 mm) | 1 |
 
-The cover prints flat and folds around the PSU. It closes the Mean Well LRS-350 (215 × 115 × 30 mm) on the front, top, bottom and both ends. The back stays open, so the PSU keeps its own mounting struts and can hang on the side of the extrusion as before. The honeycomb is open above the fan, at the vent slots and at the fan end. Around the 230 V terminals it is closed, and the terminal end has its own back wall.
+The cover prints flat and folds around the PSU. It closes the Mean Well LRS-350 (215 × 115 × 30 mm) on the front, top, bottom and both ends. The back stays open for the two [PSU holders](STL/PsuCover/LRS_Holder.stl), which hang the PSU on the side of a 4040 or 4080 extrusion. The honeycomb is open above the fan, at the vent slots and at the fan end. Around the 230 V terminals it is closed, and the terminal end has its own back wall.
 
 All three parts print with the honeycomb facing up and need no support. The U part folds on two thin hinges like the rail cover, the terminal end on one. The U part needs a print bed of at least 250 × 198 mm.
 
@@ -543,10 +548,11 @@ Two cables go through the terminal end: the mains cable, and the DC cable to the
 
 <img src="Images/psu/psu_04_thread.jpg" alt="Mains cable threaded through the round hole of the terminal end" width="49%"> <img src="Images/psu/psu_05_mains.jpg" alt="Mains cable connected to L, N and earth" width="49%">
 
-3. Set the input voltage switch on the side of the PSU to your mains voltage (230 V in Europe).
-4. Screw the cable gland into the round hole and thread the mains cable through it. The photos show the cable without the gland. Do not leave it out: it keeps a pull on the cable away from the terminals.
-5. Thread the DC cable through the slot next to it. It is not connected yet in the two photos above.
-6. Connect both cables:
+3. Screw the two PSU holders to the back of the PSU, each with two M4×8 screws. The end with the larger M5 hole sticks out over the side of the PSU.
+4. Set the input voltage switch on the side of the PSU to your mains voltage (230 V in Europe).
+5. Screw the cable gland into the round hole and thread the mains cable through it. The photos show the cable without the gland. Do not leave it out: it keeps a pull on the cable away from the terminals.
+6. Thread the DC cable through the slot next to it. It is not connected yet in the two photos above.
+7. Connect both cables:
 
 <img src="Images/psu/psu_06_wiring.jpg" alt="PSU terminals: brown and blue wire of the DC cable on +V and -V, mains cable on earth, N and L" width="100%">
 
@@ -558,7 +564,7 @@ Two cables go through the terminal end: the mains cable, and the DC cable to the
 | DC | brown | `+V` | SR5100 diode, then `DC IN +` of the brake resistor module |
 | DC | blue | `−V` | `DC IN −` of the brake resistor module |
 
-7. Tighten the gland, then pull lightly on every wire. No wire may come loose, and no bare strand may stick out of a terminal.
+8. Tighten the gland, then pull lightly on every wire. No wire may come loose, and no bare strand may stick out of a terminal.
 
 > [!IMPORTANT]
 > * The DC cable uses the same wire colours as the mains cable. Check twice that it sits on `+V` and `−V`, not on `L` and `N`.
@@ -566,16 +572,16 @@ Two cables go through the terminal end: the mains cable, and the DC cable to the
 
 ### Close the Cover
 
-<img src="Images/psu/psu_07_insert.jpg" alt="PSU in the cover, seen from the back with the mounting struts" width="49%"> <img src="Images/psu/psu_08_exits.jpg" alt="Terminal end: mains cable through the round hole, DC cable through the slot" width="49%">
+<img src="Images/psu/psu_07_insert.jpg" alt="PSU in the cover, seen from the back with the two PSU holders" width="49%"> <img src="Images/psu/psu_08_exits.jpg" alt="Terminal end: mains cable through the round hole, DC cable through the slot" width="49%">
 
-8. Lay the PSU with its front into the U part. The fan sits behind the round group of open honeycombs.
-9. Push the terminal end into place. Its tongues go into the slots of the U part, the dovetails of its back wall into the notches at the back edge.
-10. Screw the four M4×8 screws through the top and bottom into the side threads of the PSU. They hold the cover and lock both ends. The photo shows cap head screws. Countersunk screws sit flush.
-11. Check the input voltage switch once more through the honeycomb.
+9. Lay the PSU with its front into the U part. The fan sits behind the round group of open honeycombs.
+10. Push the terminal end into place. Its tongues go into the slots of the U part, the dovetails of its back wall into the notches at the back edge.
+11. Screw the four M4×8 countersunk screws through the top and bottom into the side threads of the PSU. They hold the cover and lock both ends. The photo shows cap head screws. Countersunk screws sit flush.
+12. Check the input voltage switch once more through the honeycomb.
 
 <img src="Images/psu/psu_09_screws.jpg" alt="Side of the cover with two M4 screws and the input voltage switch behind the honeycomb" width="60%">
 
-12. Mount the PSU with its struts as before and connect the DC cable to the brake resistor module.
+13. Screw the holders to the extrusion with the M5×15 screws and connect the DC cable to the brake resistor module.
 
 ---
 

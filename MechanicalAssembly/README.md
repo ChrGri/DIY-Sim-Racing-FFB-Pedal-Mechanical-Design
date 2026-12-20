@@ -107,7 +107,7 @@ To cover the PSU channels, thr following thing was used (recommended to print at
 https://www.thingiverse.com/thing:5158578
 
 An adapter to mount the PSU to 4040/4080 aluminium extrusions can be found here: <br>
-[STL](../STL/PSU/LRS_Holder.stl) <br>
+[STL](../MechanicalDesign_11_20215/Build/STL/PsuCover/LRS_Holder.stl) <br>
 [CAD](../CAD/PSU/LRS_Holder.f3d)
 
 It requires the following screws: <br>
