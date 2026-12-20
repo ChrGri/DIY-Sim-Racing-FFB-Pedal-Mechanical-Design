@@ -54,6 +54,11 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of this assembly for other CAD programs, without the PCB (see [PCB V8 STEP](../../Wiring/PcbV8/DiyFfbPedalPcbV8.step)) |
 | [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Rail cover, flat as printed |
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
+| [`CAD/HeelRestSpacer.sc`](CAD/HeelRestSpacer.sc), [`.step`](CAD/HeelRestSpacer.step) | Heel rest spacer, 10 mm (thickness is the parameter `HS_thickness`) |
+| [`CAD/PsuCover_print.sc`](CAD/PsuCover_print.sc), [`.step`](CAD/PsuCover_print.step) | PSU cover, the three parts flat as printed |
+| [`CAD/PsuCover_assembly.sc`](CAD/PsuCover_assembly.sc) | PSU cover folded on the PSU, with the PSU, the extrusion and the PSU holders as placeholders |
+| [`LRS_Holder.f3d`](../../CAD/PSU/LRS_Holder.f3d) | PSU holder (Fusion) |
+| [`CAD/DriverCoverPcb.sc`](CAD/DriverCoverPcb.sc), [`.step`](CAD/DriverCoverPcb.step) | Servo driver cover with PCB V8 bay: top part, motor bracket and lid, in the position on the servo |
 | [`STL/`](STL/) | All printed parts, sorted into one folder per part |
 
 ---
@@ -91,7 +96,15 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Lower load cell arm adapter (left + right, both in one file) | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
 | PCB spacer | [`PCBSpacer.stl`](STL/RailCover/PCBSpacer.stl) | PETG‑CF | 2 |
 | Heel rest (optional) | [`HeelRest.stl`](STL/HeelRest/HeelRest.stl) | PETG‑CF | 1 |
+| Heel rest spacer (optional, stack to move the heel rest forward) | [`HeelRestSpacer.stl`](STL/HeelRest/HeelRestSpacer.stl) | PETG | as needed |
 | PCB V8 case | [`PCB_Case_V8.stl`](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | PETG‑CF | 1 |
+| Foldable PSU cover, U part (optional, one per PSU) | [`PsuCover_U_flat.stl`](STL/PsuCover/PsuCover_U_flat.stl) | PETG | 1 |
+| Foldable PSU cover, terminal end (optional) | [`PsuCover_TerminalEnd_flat.stl`](STL/PsuCover/PsuCover_TerminalEnd_flat.stl) | PETG | 1 |
+| Foldable PSU cover, fan end (optional) | [`PsuCover_FanEnd_flat.stl`](STL/PsuCover/PsuCover_FanEnd_flat.stl) | PETG | 1 |
+| PSU holder (optional, two per PSU) | [`LRS_Holder.stl`](STL/PsuCover/LRS_Holder.stl) | PETG | 2 |
+| Driver cover with PCB bay, top part (optional, replaces PCB V8 case and PCB spacers) | [`DriverCoverPcbTop.stl`](STL/DriverCover/DriverCoverPcbTop.stl) | PETG‑CF | 1 |
+| Driver cover, motor bracket (optional) | [`DriverCoverMotorBracket.stl`](STL/DriverCover/DriverCoverMotorBracket.stl) | PETG‑CF | 1 |
+| Driver cover, lid (optional) | [`DriverCoverPcbLid.stl`](STL/DriverCover/DriverCoverPcbLid.stl) | PETG‑CF | 1 |
 
 ---
 
@@ -493,6 +506,113 @@ It has two advantages:
 3. Hold the heel rest against the front of the pedal arm. The end of the extrusion sits in the pocket at the back of the heel rest.
 4. Put the four screws through the round openings inside the heel rest and screw them into the same holes until they are firm.
 5. Move the pedal by hand over the full travel. The heel rest must not touch the extrusion.
+
+---
+
+<a id="psu-cover"></a>
+## Step 14 — Foldable Honeycomb PSU Cover (Optional)
+
+<img src="Images/psu/psu_hero.jpg" alt="Finished foldable PSU cover on the rig, with the fan behind the open honeycomb" width="100%">
+
+| Parts | Qty |
+| :--- | :---: |
+| `PsuCover_U_flat` (printed) | 1 |
+| `PsuCover_TerminalEnd_flat` (printed) | 1 |
+| `PsuCover_FanEnd_flat` (printed) | 1 |
+| [`LRS_Holder`](STL/PsuCover/LRS_Holder.stl) (printed) | 2 |
+| M4×8 countersunk screw (ISO 10642), for the cover | 4 |
+| M4×8 screw, for the holders | 4 |
+| M5×15 screw with nut for the extrusion slot, for the holders | 2 |
+| M16×1.5 cable gland (for cables 4.5–10 mm) | 1 |
+
+The cover prints flat and folds around the PSU. It closes the Mean Well LRS-350 (215 × 115 × 30 mm) on the front, top, bottom and both ends. The back stays open for the two [PSU holders](STL/PsuCover/LRS_Holder.stl), which hang the PSU on the side of a 4040 or 4080 extrusion. The honeycomb is open above the fan, at the vent slots and at the fan end. Around the 230 V terminals it is closed, and the terminal end has its own back wall.
+
+All three parts print with the honeycomb facing up and need no support. The U part folds on two thin hinges like the rail cover, the terminal end on one. The U part needs a print bed of at least 250 × 198 mm.
+
+> [!WARNING]
+> * The PSU runs on 230 V mains. Pull the mains plug before you work on it and wait a few minutes until the green LED is off. If you are not sure about mains wiring, ask an electrician.
+> * The printed cover protects against touching the terminals, but it is not tested insulation. Always connect the protective earth and never open the cover while the PSU is plugged in.
+
+### Fold the Cover
+
+<img src="Images/psu/psu_01_parts.jpg" alt="PSU, fan end, U part and terminal end, flat as printed" width="49%"> <img src="Images/psu/psu_02_fold.jpg" alt="U part and terminal end folded, honeycomb on the outside" width="49%">
+
+1. Fold both sides of the U part up by 90°, with the honeycomb on the outside. Fold the terminal end into an L.
+2. Put the fan end into the U part, at the end with the round group of open honeycombs for the fan. The tongues go into the slots of the U part.
+
+<img src="Images/psu/psu_03_fan_end.jpg" alt="Fan end locked into the folded U part" width="60%">
+
+### Wire the PSU
+
+Two cables go through the terminal end: the mains cable, and the DC cable to the [hardware brake resistor module](https://github.com/ChrGri/Diy_Hardware_BrakeResistor). Thread both **before** you connect them.
+
+<img src="Images/psu/psu_04_thread.jpg" alt="Mains cable threaded through the round hole of the terminal end" width="49%"> <img src="Images/psu/psu_05_mains.jpg" alt="Mains cable connected to L, N and earth" width="49%">
+
+3. Screw the two PSU holders to the back of the PSU, each with two M4×8 screws. The end with the larger M5 hole sticks out over the side of the PSU.
+4. Set the input voltage switch on the side of the PSU to your mains voltage (230 V in Europe).
+5. Screw the cable gland into the round hole and thread the mains cable through it. The photos show the cable without the gland. Do not leave it out: it keeps a pull on the cable away from the terminals.
+6. Thread the DC cable through the slot next to it. It is not connected yet in the two photos above.
+7. Connect both cables:
+
+<img src="Images/psu/psu_06_wiring.jpg" alt="PSU terminals: brown and blue wire of the DC cable on +V and -V, mains cable on earth, N and L" width="100%">
+
+| Cable | Wire | PSU terminal | Goes to |
+| :--- | :--- | :--- | :--- |
+| Mains | brown | `L` | mains plug |
+| Mains | blue | `N` | mains plug |
+| Mains | green/yellow | ⏚ (earth) | mains plug |
+| DC | brown | `+V` | SR5100 diode, then `DC IN +` of the brake resistor module |
+| DC | blue | `−V` | `DC IN −` of the brake resistor module |
+
+8. Tighten the gland, then pull lightly on every wire. No wire may come loose, and no bare strand may stick out of a terminal.
+
+> [!IMPORTANT]
+> * The DC cable uses the same wire colours as the mains cable. Check twice that it sits on `+V` and `−V`, not on `L` and `N`.
+> * The servo is not connected to the PSU directly. Its supply comes from the `DC IN` terminals of the brake resistor module, see the [wiring diagram](../../Wiring/PcbV8/wiring_diagram.svg).
+
+### Close the Cover
+
+<img src="Images/psu/psu_07_insert.jpg" alt="PSU in the cover, seen from the back with the two PSU holders" width="49%"> <img src="Images/psu/psu_08_exits.jpg" alt="Terminal end: mains cable through the round hole, DC cable through the slot" width="49%">
+
+9. Lay the PSU with its front into the U part. The fan sits behind the round group of open honeycombs.
+10. Push the terminal end into place. Its tongues go into the slots of the U part, the dovetails of its back wall into the notches at the back edge.
+11. Screw the four M4×8 countersunk screws through the top and bottom into the side threads of the PSU. They hold the cover and lock both ends. The photo shows cap head screws. Countersunk screws sit flush.
+12. Check the input voltage switch once more through the honeycomb.
+
+<img src="Images/psu/psu_09_screws.jpg" alt="Side of the cover with two M4 screws and the input voltage switch behind the honeycomb" width="60%">
+
+13. Screw the holders to the extrusion with the M5×15 screws and connect the DC cable to the brake resistor module.
+
+---
+
+<a id="driver-cover"></a>
+## Step 15 — Driver Cover with PCB Bay (Optional)
+
+| Parts | Qty |
+| :--- | :---: |
+| `DriverCoverPcbTop` (printed) | 1 |
+| `DriverCoverMotorBracket` (printed) | 1 |
+| `DriverCoverPcbLid` (printed) | 1 |
+| M3×16 countersunk screw (ISO 10642) | 1 |
+| M3×10 countersunk screw (ISO 10642) | 1 |
+
+The printed cover replaces the plastic cover and the lid of the servo driver. It has the same shape as the original cover, only longer, and the PCB V8 sits in the front part on top of the motor. With this cover the PCB V8 case and the PCB spacers from step 12 are not needed.
+
+The cover is printed in three parts:
+
+* **Top part:** prints with the floor on the bed. Only the two ledges that carry the lid may need support.
+* **Motor bracket:** prints with its front face on the bed.
+* **Lid:** prints with the top face on the bed. The pin names are engraved 0.5 mm deep into the top face, so they print on the bed without support.
+
+1. Remove the plastic cover and the lid of the servo driver. Keep all screws.
+2. Slide the motor bracket over the cables through the slot in its bottom bar, fit it at the back of the motor and screw it in with the original screws.
+3. Put the top part on the motor and screw it in with the two original screws at the ends of the rails.
+4. Put the PCB V8 into the bay: the rear mounting hole goes onto the pin, the front hole lies on the dome.
+5. Lead the cables through the slots in the side wall to the screw terminals.
+6. Put the lid on. The cut-outs fit over the connectors of the driver.
+7. Screw the M3×16 screw through the lid and the PCB into the front dome. Screw the M3×10 screw into the rear dome.
+
+The lid shows the pin names of the PCB terminals and of the servo connectors, as printed on the PCB and the servo. The two small holes next to them give access to the `BOOT` and `RST` buttons of the ESP32: press them with a toothpick or a paper clip. The window between them shows the status LED.
 
 ---
 
