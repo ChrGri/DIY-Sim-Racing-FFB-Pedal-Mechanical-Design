@@ -560,7 +560,7 @@ The cover is printed in three parts:
 6. Put the lid on. The cut-outs fit over the connectors of the driver.
 7. Screw the M3×16 screw through the lid and the PCB into the front dome. Screw the M3×10 screw into the rear dome.
 
-The lid shows the pin names of the PCB terminals and of the servo connectors, as printed on the PCB and the servo. The two small holes next to them give access to the `BOOT` and `RST` buttons of the ESP32: press them with a toothpick or a paper clip.
+The lid shows the pin names of the PCB terminals and of the servo connectors, as printed on the PCB and the servo. The two small holes next to them give access to the `BOOT` and `RST` buttons of the ESP32: press them with a toothpick or a paper clip. The window between them shows the status LED.
 
 ---
 
