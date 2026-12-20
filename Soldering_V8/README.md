@@ -62,6 +62,13 @@ Bend the leads so that the resistor lies flat on the module, above the two middl
 > Without this resistor, the servo can start with its red ALM LED on (permanent alarm) when it is switched on at the same time as the ESP32. See [SP3232 pull-up: motivation and measurements](SP3232_PullUp.md).
 
 ### 2️⃣ ADS1220 Assembly
+> [!WARNING]
+> **Check the module before soldering it.** Some batches of these ADS1220 modules have a layout fault: `SCLK` is shorted to `DGND` behind the 24 Ohm series resistor, which makes SPI communication impossible. The pedal log then shows `ADS1220 not found!` with a register read-back of all `0x00`.
+>
+> With the module unpowered, measure the resistance between the `SCLK` and `DGND` pins:
+> - **Megaohm range:** module is fine
+> - **About 24 Ohm or less:** faulty module, don't use it. If several modules from the same order show this, order replacements from a different seller and measure them too.
+
 Correct length pin headers came with the ADS1220. Place them on the PCB.
 
 The ADS1220 was placed on the pins next. Match the pin labels on the module with the silkscreen (AIN0 … AGND on the side facing the screw terminals).
