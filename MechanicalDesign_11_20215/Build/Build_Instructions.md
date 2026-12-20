@@ -553,7 +553,7 @@ The cover is printed in three parts:
 * **Lid:** prints with the top face on the bed. The pin names are engraved 0.5 mm deep into the top face, so they print on the bed without support.
 
 1. Remove the plastic cover and the lid of the servo driver. Keep all screws.
-2. Fit the motor bracket at the back of the motor and screw it in with the original screws.
+2. Slide the motor bracket over the cables through the slot in its bottom bar, fit it at the back of the motor and screw it in with the original screws.
 3. Put the top part on the motor and screw it in with the two original screws at the ends of the rails.
 4. Put the PCB V8 into the bay: the rear mounting hole goes onto the pin, the front hole lies on the dome.
 5. Lead the cables through the slots in the side wall to the screw terminals.
