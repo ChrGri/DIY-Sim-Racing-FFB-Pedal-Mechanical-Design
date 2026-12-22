@@ -105,6 +105,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Driver cover with PCB bay, top part (optional, replaces PCB V8 case and PCB spacers) | [`DriverCoverPcbTop.stl`](STL/DriverCover/DriverCoverPcbTop.stl) | PETG‑CF | 1 |
 | Driver cover, motor bracket (optional) | [`DriverCoverMotorBracket.stl`](STL/DriverCover/DriverCoverMotorBracket.stl) | PETG‑CF | 1 |
 | Driver cover, lid (optional) | [`DriverCoverPcbLid.stl`](STL/DriverCover/DriverCoverPcbLid.stl) | PETG‑CF | 1 |
+| Driver cover, lid labels (optional, white; print together with the lid as a second color, for example with an AMS) | [`DriverCoverPcbLidText.stl`](STL/DriverCover/DriverCoverPcbLidText.stl) | PETG or PLA, white | 1 |
 
 ---
 
