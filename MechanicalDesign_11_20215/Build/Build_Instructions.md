@@ -595,22 +595,55 @@ Two cables go through the terminal end: the mains cable, and the DC cable to the
 | :--- | :---: |
 | [`DriverCoverPcbTop`](STL/DriverCover/DriverCoverPcbTop.stl) (printed) | 1 |
 | [`DriverCoverMotorBracket`](STL/DriverCover/DriverCoverMotorBracket.stl) (printed) | 1 |
-| [`DriverCoverPcbLid`](STL/DriverCover/DriverCoverPcbLid.stl) (printed) | 1 |
-| M3×16 countersunk screw (ISO 10642) | 1 |
-| M3×10 countersunk screw (ISO 10642) | 1 |
+| [`DriverCoverPcbLid`](STL/DriverCover/DriverCoverPcbLid.stl) (printed, black) | 1 |
+| [`DriverCoverPcbLidText`](STL/DriverCover/DriverCoverPcbLidText.stl) (printed, white, together with the lid) | 1 |
+| M3×6 countersunk screw (ISO 10642), for the lid | 5 |
+| M3×8 cylinder head screw, for the PCB V8 | 2 |
 | Thin stranded wire, for the servo signals | 9 pieces |
 
-The printed cover replaces the plastic cover and the lid of the servo driver. It has the same shape as the original cover, only longer, and the PCB V8 sits in the front part on top of the motor. The wires between the servo and the PCB stay inside the cover. With this cover the PCB V8 case and the PCB spacers from step 12 are not needed.
+The printed cover replaces the plastic cover of the servo driver and the black plastic frame between the motor and the heat sink. It has the same shape as the original cover, only longer, and the PCB V8 sits in the front part on top of the motor. The wires between the servo and the PCB stay inside the cover. With this cover the PCB V8 case and the PCB spacers from step 12 are not needed.
 
 The cover is printed in three parts:
 
 * **Top part:** prints with the floor on the bed. Only the two ledges that carry the lid may need support.
-* **Motor bracket:** prints with its front face on the bed.
-* **Lid:** prints with the top face on the bed. The pin names are engraved 0.5 mm deep into the top face, so they print on the bed without support.
+* **Motor bracket:** prints with its front face on the bed. It replaces the original frame of the driver.
+* **Lid:** prints with the top face on the bed. The labels `36V`, `GND`, `BOOT`, `LED` and `RST` are separate bodies in `DriverCoverPcbLidText.stl`, flush with the top face. Load both STLs as one object with two parts, give the lid black and the labels white (AMS or a filament change after the first layers).
 
 > [!WARNING]
 > * Switch off the 36 V supply and unplug the servo and the USB cable before you open the servo driver. Wait a few minutes until all LEDs are off.
-> * Soldering on the servo driver is at your own risk and may void its warranty. If you do not want to solder, use the plugs of the servo and lead the cables from outside through the slots in the side wall to the PCB.
+> * Opening the servo driver, cutting its frame and soldering on the driver board is at your own risk and may void its warranty. The original frame cannot be used again after it is cut.
+
+### Take the Servo Driver Apart
+
+In the photos, **red** circles are screws you take out, **green** circles are screws you put back in, **yellow** circles are screws that stay where they are.
+
+1. Remove the plastic cover of the servo driver. Pull the green driver board with the connectors out of its sockets. You will wire it to the PCB V8 later.
+2. Take out the six screws of the heat sink and lift it off. The DIP switches stay on the power board below it, do not change them.
+
+<img src="Images/pcb_cover/servo_01_heatsink.jpg" alt="Heat sink at the end of the motor, six screws marked red" width="49%"> <img src="Images/pcb_cover/servo_02_power_board.jpg" alt="Power board without heat sink, two screws marked red, the three screws of the motor wires marked yellow" width="49%">
+
+3. Take out the two screws at the lower corners of the power board. The three screws in the middle hold the motor wires (red, black, blue). Leave them in.
+4. Lift the power board carefully. It stays connected to the motor by its wires.
+5. Take out the screw that holds the black frame to the motor, next to the motor wires. The silver screw above it holds the encoder board. Leave it in.
+
+<img src="Images/pcb_cover/servo_03_frame_screw.jpg" alt="Power board lifted, the frame screw marked red, the encoder screw marked yellow" width="49%"> <img src="Images/pcb_cover/servo_04_frame_cut.jpg" alt="Bottom bar of the original frame, cut in the middle" width="49%">
+
+6. The motor wires run through the closed bottom bar of the frame, so the frame cannot be pulled off over them. Cut the bottom bar through in the middle, between the two screw bosses, with a fine saw or a side cutter. Bend the frame open a little and pull it off over the wires.
+
+<img src="Images/pcb_cover/servo_05_frame_off.jpg" alt="Motor end without frame, the power board hangs on its wires" width="49%"> <img src="Images/pcb_cover/servo_06_trial_fit.jpg" alt="Driver board plugged onto the pins of the power board for a trial fit" width="49%">
+
+The photo on the right shows a trial fit: the driver board plugged onto the pins of the power board, before the heat sink goes back on. It shows where the board will sit later in the top part.
+
+### Fit the Motor Bracket
+
+7. Slide the printed motor bracket over the motor wires through the slot in its bottom bar and set it onto the end of the motor. Screw it on with the frame screw from step 5.
+
+<img src="Images/pcb_cover/servo_07_bracket.jpg" alt="Printed motor bracket on the motor, frame screw marked green" width="49%"> <img src="Images/pcb_cover/servo_08_board_back.jpg" alt="Power board back in the motor bracket, two screws marked green" width="49%">
+
+8. Lay the power board back into the bracket. Fold the motor wires so that they are not pinched. Screw it in with the two screws from step 3.
+9. Put the heat sink back on and screw it in with four screws: only the four screws on the sides (1–4) are needed. The two holes at the DIP switch end stay empty. Check that the DIP switches can still be seen through the window.
+
+<img src="Images/pcb_cover/servo_09_heatsink_back.jpg" alt="Heat sink back on the motor bracket, the four side screws marked green" width="49%">
 
 ### Prepare the PCB V8
 
@@ -623,13 +656,11 @@ Solder the PCB V8 as described in the [PCB V8 guide](../../Soldering_V8). The ex
 
 ### Wire the Servo Driver to the PCB
 
-1. Remove the plastic cover and the lid of the servo driver. Keep all screws.
-2. Pull the green driver board with the connectors out of its sockets on the motor.
-3. Solder nine wires to the back of the board: three to the pins of the RS232 connector and six to the pins of the signal connector. Make them long enough that both boards can lie next to each other as in the photos below. Cut the ends short and check that no solder joint touches the next one.
+10. Solder nine wires to the back of the driver board from step 1: three to the pins of the RS232 connector and six to the pins of the signal connector. Make them long enough that both boards can lie next to each other as in the photos below. Cut the ends short and check that no solder joint touches the next one.
 
 <img src="Images/pcb_cover/pcb_cover_03_solder.jpg" alt="Back of the servo driver board with three RS232 wires and six signal wires soldered to the connector pins" width="60%">
 
-4. Connect the other ends to the screw terminals of the PCB:
+11. Connect the other ends to the screw terminals of the PCB:
 
 <img src="Images/pcb_cover/pcb_cover_04_terminals.jpg" alt="PCB V8 with the RS232 wires and the six servo signal wires in the screw terminals" width="100%">
 
@@ -652,17 +683,20 @@ RX and TX are crossed. In the photo of the back, the RS232 pins from top to bott
 
 ### Insert the Boards
 
-<img src="Images/pcb_cover/pcb_cover_05_wired.jpg" alt="Servo driver board and PCB V8 connected with nine wires" width="49%"> <img src="Images/pcb_cover/pcb_cover_06_insert.jpg" alt="Both boards in the top part, with the wires in the bay next to the terminals" width="49%">
+<img src="Images/pcb_cover/pcb_cover_05_wired.jpg" alt="Servo driver board and PCB V8 connected with nine wires" width="49%"> <img src="Images/pcb_cover/servo_10_boards.jpg" alt="Both boards in the top part, the lid next to it" width="49%">
 
-5. Put both boards into the top part. The pins of the driver board stick out at the open end. The rear mounting hole of the PCB goes onto the pin, the front hole lies on the dome.
-6. Lay the wires under the PCB and into the space next to the screw terminals. They must not stick out over the side walls.
+12. Put both boards into the top part. The pins of the driver board stick out at the open end.
+13. Screw the PCB V8 to the two domes with the two M3×8 screws.
+14. Lay the wires under the PCB and into the space next to the screw terminals. They must not stick out over the side walls.
 
 ### Mount the Cover and Connect the Load Cell
 
-7. Slide the motor bracket over the cables through the slot in its bottom bar, fit it at the back of the motor and screw it in with the original screws.
-8. Put the top part on the motor. Push the pins of the driver board straight into their sockets, without bending them.
-9. Screw the top part in with the two original screws at the ends of the rails.
-10. Lead the load cell cable from outside through the side slot next to the load cell terminal and connect it:
+15. Put the top part on the motor. Push the pins of the driver board straight into the sockets of the power board, without bending them.
+16. Screw the top part in with the two original screws at the ends of the rails.
+
+<img src="Images/pcb_cover/servo_11_top_on_motor.jpg" alt="Top part on the motor, the driver board plugged in at the heat sink end, the PCB V8 behind it" width="60%">
+
+17. Lead the load cell cable from outside through the side slot next to the load cell terminal and connect it:
 
 <img src="Images/pcb_cover/pcb_cover_07_loadcell.jpg" alt="Open cover on the motor with the load cell wires in the load cell terminal" width="100%">
 
@@ -678,21 +712,20 @@ The wire colours differ between load cells. Check the label or the datasheet of 
 
 ### Close the Cover
 
-<img src="Images/pcb_cover/pcb_cover_08_lid.jpg" alt="Closed cover, the load cell cable leaves through the side slot and is tied up in a coil" width="49%"> <img src="Images/pcb_cover/pcb_cover_09_side.jpg" alt="Finished pedal from the side with the closed cover on top of the motor" width="49%">
+<img src="Images/pcb_cover/servo_12_lid.jpg" alt="Closed lid with the five lid screws marked green" width="40%"> <img src="Images/pcb_cover/servo_13_done.jpg" alt="Finished pedal with the closed driver cover on top of the motor" width="58%">
 
-11. If you held the PCB with a screw in the front dome while wiring, as in the photo above, remove it.
-12. Put the lid on. The cut-outs fit over the connectors of the driver.
-13. Screw the M3×16 screw through the lid and the PCB into the front dome. Screw the M3×10 screw into the rear dome. The photos show other screw heads. Countersunk screws sit flush.
-14. Coil up the rest of the load cell cable and fix it with a cable tie. Move the pedal by hand over the full travel: the cable must not be pulled or pinched.
+18. Put the lid on. The 36 V connector of the driver sits in the window at the heat sink end.
+19. Screw the lid on with the five M3×6 countersunk screws. In the photo the screw in the middle (3) is not in yet.
+20. Coil up the rest of the load cell cable and fix it with a cable tie. Move the pedal by hand over the full travel: the cable must not be pulled or pinched.
 
 ### Plug In
 
-<img src="Images/pcb_cover/pcb_cover_10_plugged.jpg" alt="Cover with the 36 V plug in the servo, the USB-C cable at the front and the green status LED" width="100%">
+<img src="Images/pcb_cover/pcb_cover_10_plugged.jpg" alt="Cover with the 36 V plug in the servo, the USB-C cable at the front and the status LED window" width="100%">
 
-15. Plug the 36 V cable from the [hardware brake resistor module](https://github.com/ChrGri/Diy_Hardware_BrakeResistor) into the servo. Check the polarity against the lid: `36V` and `GND`.
-16. Plug the USB-C cable in through the opening at the front. For the first start, follow the order under "Mounting and Power Up" in the [PCB V8 guide](../../Soldering_V8/README.md).
+21. Plug the 36 V cable from the [hardware brake resistor module](https://github.com/ChrGri/Diy_Hardware_BrakeResistor) into the servo. Check the polarity against the lid: `36V` and `GND`.
+22. Plug the USB-C cable in through the opening at the front. For the first start, follow the order under "Mounting and Power Up" in the [PCB V8 guide](../../Soldering_V8/README.md).
 
-The lid shows the pin names of the PCB terminals and of the servo connectors, as printed on the PCB and the servo. The two small holes next to them give access to the `BOOT` and `RST` buttons of the ESP32: press them with a toothpick or a paper clip. The window between them shows the status LED.
+The white labels `36V` and `GND` on the lid stand at the height of their pins. At the front, the two small holes next to `BOOT` and `RST` give access to the buttons of the ESP32: press them with a toothpick or a paper clip. The window at `LED` shows the status LED.
 
 ---
 
