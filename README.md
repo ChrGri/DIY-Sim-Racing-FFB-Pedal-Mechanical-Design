@@ -15,6 +15,16 @@ A force-feedback pedal is the next step after spring or damper based pedals. A h
   <a href="MechanicalDesign_11_20215/Build/Build_Instructions.md"><img src="MechanicalDesign_11_20215/Build/Images/render/hero.jpg" alt="3D printed DIY FFB pedal" width="100%"></a>
 </p>
 
+### Pick Your Build
+
+The parts are modular. Choose the combination you like:
+
+| Full kit | Minimal | With driver cover |
+| :---: | :---: | :---: |
+| <img src="MechanicalDesign_11_20215/Build/Images/render/variant_full_front.jpg" alt="Full kit seen from the front" width="100%"> | <img src="MechanicalDesign_11_20215/Build/Images/render/variant_minimal_front.jpg" alt="Minimal build seen from the front" width="100%"> | <img src="MechanicalDesign_11_20215/Build/Images/render/variant_driver_cover_front.jpg" alt="Build with driver cover seen from the front" width="100%"> |
+| <img src="MechanicalDesign_11_20215/Build/Images/render/variant_full.jpg" alt="Full kit seen from the rear" width="100%"> | <img src="MechanicalDesign_11_20215/Build/Images/render/variant_minimal.jpg" alt="Minimal build seen from the rear" width="100%"> | <img src="MechanicalDesign_11_20215/Build/Images/render/variant_driver_cover.jpg" alt="Build with driver cover seen from the rear" width="100%"> |
+| Heel rest, side guards, PCB V8 case on the rail cover | Without heel rest and side guards | PCB V8 under one lid with the servo driver ([step 15](MechanicalDesign_11_20215/Build/Build_Instructions.md#step-15--driver-cover-with-pcb-bay-optional)) |
+
 > [!WARNING]
 > The FFB pedal is a robot and can be dangerous. Read the [Disclaimer & Safety](#disclaimer-safety) section before you start.
 
