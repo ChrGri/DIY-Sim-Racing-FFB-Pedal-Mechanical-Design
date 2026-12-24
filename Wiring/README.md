@@ -1,5 +1,7 @@
 # 🔌 Wiring and PCB Files
 
+The step-by-step wiring of the pedal is in the [wiring guide](Wiring_Guide.md).
+
 ## ✅ Current PCB
 | Folder | Content |
 | :--- | :--- |

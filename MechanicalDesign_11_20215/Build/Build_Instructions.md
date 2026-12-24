@@ -157,6 +157,7 @@ Also needed:
 ## 🧰 Before You Start
 
 * **Print all parts first.** The settings are in [Print Settings](#print-settings).
+* **Electronics first:** Solder the [PCB V8](../../Soldering_V8) before you start. It is mounted in step 12 (or step 15). The wiring follows after the mechanics in the [wiring guide](../../Wiring/Wiring_Guide.md).
 * **Spring ball nuts:** a small sprung ball holds the nut in place in the slot, so it does not slide while you fit the part. Slide the nut in from the end of the extrusion.
 * **Self-cut threads:** the faceplate has Ø 4.7 mm holes without a thread. The M5 screws cut their own thread into the plastic. Stop turning as soon as the screw is firm, or the thread will strip.
 * **Tools:** hex keys for M4, M5 and M8 screws, screwdrivers that match the M2.5 countersunk screws and the 3.5 mm screws (the drive depends on the screws you buy), a countersink, a vice or a flat piece of wood to press in the bearings.
@@ -477,7 +478,7 @@ Push one cover onto each end of the extrusion.
 | PCB V8 case (printed) | 1 |
 | M3×15 cylinder head screw | 2 |
 
-The PCB V8 is mounted on the side of the rail cover with the PCB spacer. The electronics assembly is described in the [PCB V8 guide](../../Soldering_V8).
+The PCB V8 is mounted on the side of the rail cover with the PCB spacer. Solder it first as described in the [PCB V8 guide](../../Soldering_V8). The wires are connected later, see the [wiring guide](../../Wiring/Wiring_Guide.md).
 
 The PCB V8 case covers the PCB on the rail. It has slots for screwdriver access to the screw terminals, an opening for the USB port and a hole for the status LED. The CAD model can be found [here](../../CAD/JKK_rail_chris/KK60_Cover_PCB_V8.solidcraft) ([STEP](../../CAD/JKK_rail_chris/PCB_Case_V8.step)).
 
@@ -620,9 +621,9 @@ In the photos, **red** circles are screws you take out, **green** circles are sc
 1. Remove the plastic cover of the servo driver. Pull the green driver board with the connectors out of its sockets. You will wire it to the PCB V8 later.
 2. Take out the six screws of the heat sink and lift it off. The DIP switches stay on the power board below it, do not change them.
 
-<img src="Images/pcb_cover/servo_01_heatsink.jpg" alt="Heat sink at the end of the motor, six screws marked red" width="49%"> <img src="Images/pcb_cover/servo_02_power_board.jpg" alt="Power board without heat sink, two screws marked red, the three screws of the motor wires marked yellow" width="49%">
+<img src="Images/pcb_cover/servo_01_heatsink.jpg" alt="Heat sink at the end of the motor, six screws marked red" width="49%"> <img src="Images/pcb_cover/servo_02_power_board.jpg" alt="Power board without heat sink, two screws marked red" width="49%">
 
-3. Take out the two screws at the lower corners of the power board. The three screws in the middle hold the motor wires (red, black, blue). Leave them in.
+3. Take out the two screws at the lower corners of the power board.
 4. Lift the power board carefully. It stays connected to the motor by its wires.
 5. Take out the screw that holds the black frame to the motor, next to the motor wires. The silver screw above it holds the encoder board. Leave it in.
 
@@ -723,10 +724,10 @@ The wire colours differ between load cells. Check the label or the datasheet of 
 <img src="Images/pcb_cover/pcb_cover_10_plugged.jpg" alt="Cover with the 36 V plug in the servo, the USB-C cable at the front and the status LED window" width="100%">
 
 21. Plug the 36 V cable from the [hardware brake resistor module](https://github.com/ChrGri/Diy_Hardware_BrakeResistor) into the servo. Check the polarity against the lid: `36V` and `GND`.
-22. Plug the USB-C cable in through the opening at the front. For the first start, follow the order under "Mounting and Power Up" in the [PCB V8 guide](../../Soldering_V8/README.md).
+22. Plug the USB-C cable in through the opening at the front. For the first start, follow the order under "First Power Up" in the [wiring guide](../../Wiring/Wiring_Guide.md).
 
 The white labels `36V` and `GND` on the lid stand at the height of their pins. At the front, the two small holes next to `BOOT` and `RST` give access to the buttons of the ESP32: press them with a toothpick or a paper clip. The window at `LED` shows the status LED.
 
 ---
 
-The mechanical build is finished. Continue with the [electronics assembly](../../Soldering_V8) and the [software setup](../../FinalizingSoftware/README.md).
+The mechanical build is finished. Continue with the [wiring](../../Wiring/Wiring_Guide.md) and the [software setup](../../FinalizingSoftware/README.md).

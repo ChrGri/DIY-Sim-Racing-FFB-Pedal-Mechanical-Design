@@ -31,4 +31,4 @@ From left to right, as printed on the PCB:
 
 <img src="wiring_diagram.svg" width="100%">
 
-The assembly guide can be found [here](../../Soldering_V8).
+The assembly guide can be found [here](../../Soldering_V8), the wiring guide [here](../Wiring_Guide.md).

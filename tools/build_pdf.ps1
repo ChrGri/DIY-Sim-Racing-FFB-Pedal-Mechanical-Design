@@ -24,9 +24,10 @@ $chapters = @(
   @{ File = "BOM\Mechanics\README.md";                           Title = "📦 Mechanical BOM" },
   @{ File = "BOM\Electronics\README.md";                         Title = "📦 Electronics BOM" },
   @{ File = "PcbOrder\README.md";                                Title = "🧾 Order PCB" },
-  @{ File = "MechanicalDesign_11_20215\Build\Build_Instructions.md"; Title = "🦶 Mechanical Assembly" },
   @{ File = "Soldering_V8\README.md";                            Title = "🔌 Electronics Assembly (PCB V8)" },
   @{ File = $null;                                               Title = "🔥 Hardware Brake Resistor" },
+  @{ File = "MechanicalDesign_11_20215\Build\Build_Instructions.md"; Title = "🦶 Mechanical Assembly" },
+  @{ File = "Wiring\Wiring_Guide.md";                           Title = "🔌 Wiring and First Start" },
   @{ File = "FinalizingSoftware\README.md";                      Title = "💻 Software Finalization" }
 )
 
