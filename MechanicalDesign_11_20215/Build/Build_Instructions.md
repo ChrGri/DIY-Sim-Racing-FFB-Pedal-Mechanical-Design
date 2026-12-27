@@ -53,6 +53,8 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | [`CAD/DiyPedalAssemblyV3_BuildManual.sc`](CAD/DiyPedalAssemblyV3_BuildManual.sc) | SolidCraft assembly used for the renders in this guide, including all screws and nuts |
 | [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of this assembly for other CAD programs, without the PCB (see [PCB V8 STEP](../../Wiring/PcbV8/DiyFfbPedalPcbV8.step)) |
 | [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Rail cover, flat as printed |
+| [`CAD/RailCladding_fold_bellows.sc`](CAD/RailCladding_fold_bellows.sc), [`.step`](CAD/RailCladding_fold_bellows.step) | Rail cover with four more screw holes for the rail bellows, flat as printed |
+| [`CAD/RailBellows.sc`](CAD/RailBellows.sc), [`.step`](CAD/RailBellows.step) | Front and rear rail bellows as printed (wall thickness is the parameter `t`, width is `W`) |
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
 | [`CAD/HeelRestSpacer.sc`](CAD/HeelRestSpacer.sc), [`.step`](CAD/HeelRestSpacer.step) | Heel rest spacer, 10 mm (thickness is the parameter `HS_thickness`) |
 | [`CAD/PsuCover_print.sc`](CAD/PsuCover_print.sc), [`.step`](CAD/PsuCover_print.step) | PSU cover, the three parts flat as printed |
@@ -68,6 +70,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 * **Base:** one 3060 aluminium extrusion, 400 mm long. It lies flat with the 60 mm side up.
 * **Linear rail:** a KK60 rail on a printed adapter plate at the rear of the extrusion.
 * **Rail cover:** one printed part, folded around the rail.
+* **Rail bellows (optional):** two bellows printed from TPU close the opening of the rail cover in front of and behind the load cell arm.
 * **Servo:** an iSV57T on the front of the rail, connected to the spindle with a coupler.
 * **Pedal arm:** turns on two screw bearings at the front of the extrusion.
 * **Faceplate:** screwed to the top of the pedal arm, with a side guard on each side.
@@ -91,6 +94,9 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Load cell arm, back | [`Loadcell-Arm-Back.stl`](STL/LoadcellArm/Loadcell-Arm-Back.stl) | PETG‑CF | 1 |
 | Rail adapter plate | [`JKK60_to_3060_adapter.stl`](STL/3060_adapter/JKK60_to_3060_adapter.stl) | PETG‑CF | 1 |
 | Rail cover (one part, folded) | [`RailCladding_fold.stl`](STL/RailCover/RailCladding_fold.stl) | PETG‑CF | 1 |
+| Rail cover for the rail bellows (optional, replaces the rail cover) | [`RailCladding_fold_bellows.stl`](STL/RailCover/RailCladding_fold_bellows.stl) | PETG‑CF | 1 |
+| Rail bellows, front (optional) | [`RailBellows_front.stl`](STL/RailCover/RailBellows_front.stl) | TPU 95A | 1 |
+| Rail bellows, rear (optional) | [`RailBellows_rear.stl`](STL/RailCover/RailBellows_rear.stl) | TPU 95A | 1 |
 | Extrusion end cover | [`3060_cover.stl`](STL/3060EndCover/3060_cover.stl) | PETG‑CF | 2 |
 | Upper load cell arm adapter | [`8mmUpperAdapter v4.stl`](STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | TPE 83A | 2 |
 | Lower load cell arm adapter (left + right, both in one file) | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
@@ -115,6 +121,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | :--- | :--- | :--- |
 | [PETG‑CF](https://link.amazon/B04hdXFsW) | all parts except the load cell arm adapters. The carbon fiber particles make the parts very stiff, and PETG provides good layer bonding while offering better heat resistance than PLA. | 10 perimeters, 10 top/bottom layers, 20% infill, 270 °C hotend, 70 °C bed |
 | [TPE 83A](https://amzn.to/4oZeoHs) | load cell arm adapters. Absorbs system noise and vibration. | 4 perimeters, 0 top/bottom layers, 90% infill, 250 °C hotend, 70 °C bed |
+| TPU 95A | rail bellows (optional) | 0.8 mm walls (two 0.4 mm lines), no support, temperatures as given by the filament manufacturer |
 
 ---
 
@@ -136,7 +143,7 @@ From left to right in the picture:
 | M4×16 cylinder head screw | 4 | Step 2 |
 | Screw 3.5×30 | 6 | Step 4 |
 | Screw 3.5×20 | 2 | Step 4 |
-| M2.5×6 countersunk screw | 4 | Step 9 |
+| M2.5×6 countersunk screw | 4 (8 with the [rail bellows](#rail-bellows)) | Step 9 |
 | 3030 M5 spring ball nut | 4 | Step 3 |
 | 3030 M6 spring ball nut | 2 | Step 8 |
 
@@ -150,7 +157,7 @@ Also needed:
 | PTFE tape | 1 | Step 1 |
 | Screw bearing JS695-13-5C3L8M6 | 2 | Step 8 |
 | M6×12×1.6 flat washer | 2 | Step 8 |
-| M3×15 cylinder head screw | 2 | Step 12 |
+| M3×15 cylinder head screw (M3×10 with the [rail bellows](#rail-bellows)) | 2 | Step 12 |
 
 ---
 
@@ -430,6 +437,36 @@ The cover is printed flat as one part, with the honeycomb facing up (right pictu
 
 <img src="Images/DSC00241.JPG" alt="Step 9: real build" width="49%"> <img src="Images/DSC00242.JPG" alt="Step 9: real build" width="49%">
 
+<a id="rail-bellows"></a>
+### Rail bellows (optional)
+
+<img src="Images/build/step09b.png" alt="Rail bellows mounted: the opening of the rail cover is closed in front of and behind the load cell arm adapters" width="49%"> <img src="Images/build/step09c.png" alt="Rail bellows as printed, standing on the side" width="49%">
+
+Two flexible bellows close the opening above the rail, one in front of the lower load cell arm adapters and one behind them. They fold and stretch with the sled over its full 60 mm travel and help to keep dirt away from the spindle.
+
+> [!NOTE]
+> This part is new. The fit, force and strain were checked in CAD and by calculation, but the bellows have not been printed and tested yet. The calculation gives at most about 3 N extra force on the sled per bellows.
+
+| Parts | Qty |
+| :--- | :---: |
+| `RailBellows_front` (TPU, printed), 6 folds on top | 1 |
+| `RailBellows_rear` (TPU, printed), 4 folds on top | 1 |
+| `RailCladding_fold_bellows` (printed), replaces `RailCladding_fold` | 1 |
+| M2.5×6 countersunk screw | 4 |
+
+**Print:** TPU 95A, 0.8 mm walls (two 0.4 mm lines), no support. The STL files already stand on their side, so the folds run along the printed lines. Do not turn them.
+
+**Rail cover:** `RailCladding_fold_bellows` is the same cover with four more countersunk holes in the top. You can also drill them into a cover you already have: Ø 2.9 mm, 20 mm to the left and right of the centre line, two holes 60 mm from the front edge and two holes 12.7 mm from the rear edge. Countersink them from above.
+
+1. Fold the cover as described above. Put the thick bar of each bellows under the top of the cover, with the pilot holes facing up. The front bellows goes to the honeycomb end, the rear bellows to the closed end. The flat tongues point to each other.
+2. Screw each bellows to the cover from above with two M2.5×6 screws. They cut their own thread into the TPU, so tighten them only gently.
+3. Put the cover over the rail and fasten its sides as described above. Lay both tongues flat on the sled, with their holes above the threaded holes of the sled.
+4. In [step 10](#loadcell-arm-to-sled), put the lower adapters on top of the tongues. The same four M5×25 screws hold the adapters and the tongues. The adapters sit 1 mm higher than without the bellows.
+5. Before you switch the pedal on, push it slowly by hand over the full travel. The bellows must fold without getting caught.
+
+> [!IMPORTANT]
+> If the PCB is mounted on the rail cover ([step 12](#attach-pcb)), use **M3×10** screws instead of M3×15. The longer screws stick out about 5 mm inside the cover and hit the front bellows.
+
 ---
 
 <a id="loadcell-arm-to-sled"></a>
@@ -444,7 +481,7 @@ The cover is printed flat as one part, with the honeycomb facing up (right pictu
 
 1. Push one lower adapter onto each side of the lower M8 rod of the load cell arm. The two adapters are mirrored: the raised ring points to the bearing, and the curved slots sit in line with the load cell arm, one towards the arm and one on the far side of the rod.
 2. Swing the pedal arm until the adapters are above the sled, in the opening of the rail cover.
-3. Put the adapters on the sled. Each adapter sits on two threaded holes of the sled.
+3. Put the adapters on the sled. With the optional [rail bellows](#rail-bellows), the tongues of the bellows lie between the sled and the adapters. Each adapter sits on two threaded holes of the sled.
 4. Drop the four M5×25 screws into the adapters and screw them into the sled. The heads rest in the pockets in the top of the adapters.
 5. Push the pedal slowly by hand. The sled and the spindle move along, so this takes some force. The pedal must move over the full travel without binding.
 
@@ -476,7 +513,7 @@ Push one cover onto each end of the extrusion.
 | :--- | :---: |
 | `PCBSpacer` (printed) | 2 |
 | PCB V8 case (printed) | 1 |
-| M3×15 cylinder head screw | 2 |
+| M3×15 cylinder head screw (M3×10 with the [rail bellows](#rail-bellows)) | 2 |
 
 The PCB V8 is mounted on the side of the rail cover with the PCB spacer. Solder it first as described in the [PCB V8 guide](../../Soldering_V8). The wires are connected later, see the [wiring guide](../../Wiring/Wiring_Guide.md).
 
