@@ -26,7 +26,7 @@ Print settings can be found [here](../../MechanicalDesign_11_20215/Build/Build_I
 | Rail bellows, rear (optional) | TPU 95A | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailBellows_rear.stl) | [Rail bellows](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-bellows) |
 | 3060 end cover | PETG‑CF | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/3060EndCover/3060_cover.stl) | [Attach 3060 cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-3060-cover) |
 | PCB spacer | PETG‑CF | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/PCBSpacer.stl) | [Attach PCB](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb) |
-| Heel rest (optional) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/HeelRest/HeelRest.stl) | [Heel rest](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#heel-rest) |
+| Heel rest (optional) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/HeelRest/HeelRest.stl) or [tight contour STL](../../MechanicalDesign_11_20215/Build/STL/HeelRest/HeelRestTightContour.stl) | [Heel rest](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#heel-rest) |
 | PCB V8 case | PETG‑CF | 1 | [STL](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | [Attach PCB](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb) |
 
 <a id="servo-rail-profile-and-bearings"></a>

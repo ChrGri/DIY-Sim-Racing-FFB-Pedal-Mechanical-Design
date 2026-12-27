@@ -56,6 +56,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | [`CAD/RailCladding_fold_bellows.sc`](CAD/RailCladding_fold_bellows.sc), [`.step`](CAD/RailCladding_fold_bellows.step) | Rail cover with four more screw holes for the rail bellows, flat as printed |
 | [`CAD/RailBellows.sc`](CAD/RailBellows.sc), [`.step`](CAD/RailBellows.step) | Front and rear rail bellows as printed (wall thickness is the parameter `t`, width is `W`) |
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
+| [`CAD/HeelRestTightContour.sc`](CAD/HeelRestTightContour.sc), [`.step`](CAD/HeelRestTightContour.step) | Heel rest, tight contour variant (narrower cup, outer sides follow the cup) |
 | [`CAD/HeelRestSpacer.sc`](CAD/HeelRestSpacer.sc), [`.step`](CAD/HeelRestSpacer.step) | Heel rest spacer, 10 mm (thickness is the parameter `HS_thickness`) |
 | [`CAD/PsuCover_print.sc`](CAD/PsuCover_print.sc), [`.step`](CAD/PsuCover_print.step) | PSU cover, the three parts flat as printed |
 | [`CAD/PsuCover_assembly.sc`](CAD/PsuCover_assembly.sc) | PSU cover folded on the PSU, with the PSU, the extrusion and the PSU holders as placeholders |
@@ -101,7 +102,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Upper load cell arm adapter | [`8mmUpperAdapter v4.stl`](STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | TPE 83A | 2 |
 | Lower load cell arm adapter (left + right, both in one file) | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
 | PCB spacer | [`PCBSpacer.stl`](STL/RailCover/PCBSpacer.stl) | PETG‑CF | 2 |
-| Heel rest (optional) | [`HeelRest.stl`](STL/HeelRest/HeelRest.stl) | PETG‑CF | 1 |
+| Heel rest (optional) | [`HeelRest.stl`](STL/HeelRest/HeelRest.stl) or [`HeelRestTightContour.stl`](STL/HeelRest/HeelRestTightContour.stl) | PETG‑CF | 1 |
 | Heel rest spacer (optional, stack to move the heel rest forward) | [`HeelRestSpacer.stl`](STL/HeelRest/HeelRestSpacer.stl) | PETG | as needed |
 | PCB V8 case | [`PCB_Case_V8.stl`](../../CAD/JKK_rail_chris/PCB_Case_V8.stl) | PETG‑CF | 1 |
 | Foldable PSU cover, U part (optional, one per PSU) | [`PsuCover_U_flat.stl`](STL/PsuCover/PsuCover_U_flat.stl) | PETG | 1 |
@@ -530,7 +531,7 @@ The PCB V8 case covers the PCB on the rail. It has slots for screwdriver access 
 
 | Parts | Qty |
 | :--- | :---: |
-| `HeelRest` (printed) | 1 |
+| `HeelRest` or `HeelRestTightContour` (printed) | 1 |
 | Screw 3.5×30 (from Step 4) | 4 |
 
 The heel rest is screwed to the two middle pairs of holes in the legs of the pedal arm. It uses the screws that are already there.
@@ -538,12 +539,13 @@ The heel rest is screwed to the two middle pairs of holes in the legs of the ped
 It has two advantages:
 
 * **Comfort:** the curved floor and back support the heel.
+* **Two shapes:** `HeelRest` has a wide cup. `HeelRestTightContour` has a narrower cup with a vertical back, a horizontal floor and a round corner between them, so the heel is held from the back and the sides. Both fit the same holes. Print the one you like.
 * **Less twisting:** the heel rest connects the two legs of the pedal arm, so the arm twists less when you press the faceplate off-center. A finite element comparison of the CAD parts gives about 40 % more torsional stiffness (calculated, not measured).
 
 1. Check that the front extrusion end cover from step 11 is in place. It cannot be fitted later.
 2. Remove the four 3.5×30 screws below the opening of the pedal arm. The upper pair and the two 3.5×20 screws at the bottom stay in.
 3. Hold the heel rest against the front of the pedal arm. The end of the extrusion sits in the pocket at the back of the heel rest.
-4. Put the four screws through the round openings inside the heel rest and screw them into the same holes until they are firm.
+4. Put the four screws through the round openings inside the heel rest and screw them into the same holes until they are firm. On `HeelRestTightContour` the lower openings are longer tunnels, so you need a screwdriver with a shaft of at least 50 mm and at most 7 mm diameter.
 5. Move the pedal by hand over the full travel. The heel rest must not touch the extrusion.
 
 ---
