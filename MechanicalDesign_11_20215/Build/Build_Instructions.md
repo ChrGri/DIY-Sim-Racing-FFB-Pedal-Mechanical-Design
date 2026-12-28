@@ -96,8 +96,8 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Rail adapter plate | [`JKK60_to_3060_adapter.stl`](STL/3060_adapter/JKK60_to_3060_adapter.stl) | PETG‑CF | 1 |
 | Rail cover (one part, folded) | [`RailCladding_fold.stl`](STL/RailCover/RailCladding_fold.stl) | PETG‑CF | 1 |
 | Rail cover for the rail bellows (optional, replaces the rail cover) | [`RailCladding_fold_bellows.stl`](STL/RailCover/RailCladding_fold_bellows.stl) | PETG‑CF | 1 |
-| Rail bellows, front (optional) | [`RailBellows_front.stl`](STL/RailCover/RailBellows_front.stl) | TPU 95A | 1 |
-| Rail bellows, rear (optional) | [`RailBellows_rear.stl`](STL/RailCover/RailBellows_rear.stl) | TPU 95A | 1 |
+| Rail bellows, front (optional) | [`RailBellows_front.stl`](STL/RailCover/RailBellows_front.stl) or, without cut-off webs, [`RailBellows_front_no_webs.stl`](STL/RailCover/RailBellows_front_no_webs.stl) | TPU 95A | 1 |
+| Rail bellows, rear (optional) | [`RailBellows_rear.stl`](STL/RailCover/RailBellows_rear.stl) or, without cut-off webs, [`RailBellows_rear_no_webs.stl`](STL/RailCover/RailBellows_rear_no_webs.stl) | TPU 95A | 1 |
 | Extrusion end cover | [`3060_cover.stl`](STL/3060EndCover/3060_cover.stl) | PETG‑CF | 2 |
 | Upper load cell arm adapter | [`8mmUpperAdapter v4.stl`](STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | TPE 83A | 2 |
 | Lower load cell arm adapter (left + right, both in one file) | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
@@ -463,9 +463,11 @@ Two flexible bellows close the opening above the rail, one in front of the lower
 * Cut the rib off with scissors, so that the tongue is 27 mm long, measured from the last fold.
 * Stretch the bellows by hand until all folds open freely. The layers are only 0.6 mm apart and can stick together with a little stringing. If they are fused, increase the parameter `gap` in the CAD file.
 
+**Without webs:** [`RailBellows_front_no_webs.stl`](STL/RailCover/RailBellows_front_no_webs.stl) and [`RailBellows_rear_no_webs.stl`](STL/RailCover/RailBellows_rear_no_webs.stl) are the same bellows without the webs and the rib, so there is nothing to cut off. The layers stand free during the print and can wobble at the top. Print them at about 20 mm/s with a brim. If the top still wobbles, use the version with webs.
+
 **Rail cover:** `RailCladding_fold_bellows` is the same cover with four more countersunk holes in the top. You can also drill them into a cover you already have: Ø 2.9 mm, 20 mm to the left and right of the centre line, two holes 60 mm from the front edge and two holes 12.7 mm from the rear edge. Countersink them from above.
 
-1. Remove the cut-off webs and the rib from both bellows. Fold the cover as described above. Put the thick bar of each bellows under the top of the cover, with the pilot holes facing up. The front bellows goes to the honeycomb end, the rear bellows to the closed end. The flat tongues point to each other.
+1. Remove the cut-off webs and the rib from both bellows, if you printed the version with webs. Fold the cover as described above. Put the thick bar of each bellows under the top of the cover, with the pilot holes facing up. The front bellows goes to the honeycomb end, the rear bellows to the closed end. The flat tongues point to each other.
 2. Screw each bellows to the cover from above with two M2.5×6 screws. They cut their own thread into the TPU, so tighten them only gently.
 3. Put the cover over the rail and fasten its sides as described above. Lay both tongues flat on the sled, with their holes above the threaded holes of the sled.
 4. In [step 10](#loadcell-arm-to-sled), put the lower adapters on top of the tongues. The same four M5×25 screws hold the adapters and the tongues. The adapters sit 1 mm higher than without the bellows.
