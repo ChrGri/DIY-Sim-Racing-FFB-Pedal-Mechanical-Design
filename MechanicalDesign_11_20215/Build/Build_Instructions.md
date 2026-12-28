@@ -54,7 +54,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of this assembly for other CAD programs, without the PCB (see [PCB V8 STEP](../../Wiring/PcbV8/DiyFfbPedalPcbV8.step)) |
 | [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Rail cover, flat as printed |
 | [`CAD/RailCladding_fold_bellows.sc`](CAD/RailCladding_fold_bellows.sc), [`.step`](CAD/RailCladding_fold_bellows.step) | Rail cover with four more screw holes for the rail bellows, flat as printed |
-| [`CAD/RailBellows.sc`](CAD/RailBellows.sc), [`.step`](CAD/RailBellows.step) | Front and rear rail bellows as printed (wall thickness is the parameter `t`, width is `W`) |
+| [`CAD/RailBellows.sc`](CAD/RailBellows.sc), [`.step`](CAD/RailBellows.step) | Front and rear rail bellows as printed (parameters: wall thickness `t`, distance between the layers `gap`, width `W`) |
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
 | [`CAD/HeelRestTightContour.sc`](CAD/HeelRestTightContour.sc), [`.step`](CAD/HeelRestTightContour.step) | Heel rest, tight contour variant (narrower cup, outer sides follow the cup) |
 | [`CAD/HeelRestSpacer.sc`](CAD/HeelRestSpacer.sc), [`.step`](CAD/HeelRestSpacer.step) | Heel rest spacer, 10 mm (thickness is the parameter `HS_thickness`) |
@@ -446,20 +446,26 @@ The cover is printed flat as one part, with the honeycomb facing up (right pictu
 Two flexible bellows close the opening above the rail, one in front of the lower load cell arm adapters and one behind them. They fold and stretch with the sled over its full 60 mm travel and help to keep dirt away from the spindle.
 
 > [!NOTE]
-> This part is new. The fit, force and strain were checked in CAD and by calculation, but the bellows have not been printed and tested yet. The calculation gives at most about 3 N extra force on the sled per bellows.
+> This part is new. The fit, force and strain were checked in CAD and by calculation, but the bellows have not been tested on a pedal yet. A first version without webs was too wobbly to print. The calculation gives at most about 5 N extra force on the sled per bellows.
 
 | Parts | Qty |
 | :--- | :---: |
-| `RailBellows_front` (TPU, printed), 6 folds on top | 1 |
-| `RailBellows_rear` (TPU, printed), 4 folds on top | 1 |
+| `RailBellows_front` (TPU, printed), 13 layers | 1 |
+| `RailBellows_rear` (TPU, printed), 11 layers | 1 |
 | `RailCladding_fold_bellows` (printed), replaces `RailCladding_fold` | 1 |
 | M2.5×6 countersunk screw | 4 |
 
-**Print:** TPU 95A, 0.8 mm walls (two 0.4 mm lines), no support. The STL files already stand on their side, so the folds run along the printed lines. Do not turn them.
+**Print:** TPU 95A, 0.8 mm walls (two 0.4 mm lines), no support. The STL files already stand on their side, so the folds run along the printed lines. Do not turn them. Print slowly (about 20 to 30 mm/s) and use a brim.
+
+**Cut-off webs:** four thin webs on each side hold the folds together, so the top does not wobble during the print. The narrow rib at the end of the tongue does the same for the tongue. Remove them after the print:
+
+* Cut each web off along the tips of the folds with a sharp knife or flush cutters. Do not cut into the folds. Trim the ends of the webs flush with the thick bar.
+* Cut the rib off with scissors, so that the tongue is 27 mm long, measured from the last fold.
+* Stretch the bellows by hand until all folds open freely. The layers are only 0.6 mm apart and can stick together with a little stringing. If they are fused, increase the parameter `gap` in the CAD file.
 
 **Rail cover:** `RailCladding_fold_bellows` is the same cover with four more countersunk holes in the top. You can also drill them into a cover you already have: Ø 2.9 mm, 20 mm to the left and right of the centre line, two holes 60 mm from the front edge and two holes 12.7 mm from the rear edge. Countersink them from above.
 
-1. Fold the cover as described above. Put the thick bar of each bellows under the top of the cover, with the pilot holes facing up. The front bellows goes to the honeycomb end, the rear bellows to the closed end. The flat tongues point to each other.
+1. Remove the cut-off webs and the rib from both bellows. Fold the cover as described above. Put the thick bar of each bellows under the top of the cover, with the pilot holes facing up. The front bellows goes to the honeycomb end, the rear bellows to the closed end. The flat tongues point to each other.
 2. Screw each bellows to the cover from above with two M2.5×6 screws. They cut their own thread into the TPU, so tighten them only gently.
 3. Put the cover over the rail and fasten its sides as described above. Lay both tongues flat on the sled, with their holes above the threaded holes of the sled.
 4. In [step 10](#loadcell-arm-to-sled), put the lower adapters on top of the tongues. The same four M5×25 screws hold the adapters and the tongues. The adapters sit 1 mm higher than without the bellows.
