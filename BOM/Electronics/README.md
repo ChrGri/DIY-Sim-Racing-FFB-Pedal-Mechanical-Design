@@ -13,7 +13,7 @@ The iSV57T servo and the StepperOnline hardware bundle (servo + rail + coupler) 
 | Part  | Info | Quantity | Price | Primary link | Secondary link | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PSU | 1 PSU can power multiple pedals (2 at least) | 1 piece | 25€ | [link](https://www.omc-stepperonline.com/de/lrs-350-36-mean-well-350w-36vdc-9-7a-115-230vac-geschlossenes-schaltnetzteil-lrs-350-36?tracking=6721c5865911c) | |
-| DYLY‑107 load cell | 50 kg, good signal‑to‑noise ratio | 1 per pedal | 50€| [link](https://amzn.to/4ayAk7B) | [link](https://s.click.aliexpress.com/e/_c4c2i6k5)|
+| DYLY‑107 load cell | 50 kg, good signal‑to‑noise ratio | 1 per pedal | 50€| [link](https://www.amazon.de/dp/B0HHZJNTBP?th=1&linkCode=ll2&tag=chris0f25-21&linkId=65181f0dd29d950ccf0472058ddc7735&gaOptInStatus=true&ref_=as_li_ss_tl) | [link](https://s.click.aliexpress.com/e/_c4c2i6k5)|
 | Servo debug port connector  | Female, 5P | 1 per pedal  | 1€ | [link](https://amzn.to/4uXvVTZ) | [link](https://s.click.aliexpress.com/e/_oCbioHZ) | 
 
 ### 🖥️ Control PCB V8
@@ -30,8 +30,9 @@ The components for the V8 PCB are listed below. The V8 PCB has no power circuit,
 | Pin header | optionally, select female | | 1€| [link](https://amzn.to/4hySFCT) | [link](https://s.click.aliexpress.com/e/_ooJnkBP)|
 | 100nF ceramic capacitor | Select 104 (0.1uF) | 1 per pedal| 1.35€ per 100PC| [link](https://amzn.to/4fiyDwU) | [link](https://s.click.aliexpress.com/e/_c2yY8p15)|
 | 100Ohm resistor | Select 100 Ohm or 100R 1/4 W| 2 per pedal | 1€| [link](https://amzn.to/4yAbtLk) | [link](https://s.click.aliexpress.com/e/_c3TUM20f)|
+| 10kOhm resistor | R3, pull-up on the SP3232 module, see [why](../../Soldering_V8/SP3232_PullUp.md). 1/4 W, included in the linked set | 1 per pedal | 1€ | [link](https://www.amazon.de/dp/B07VDWSQBH?&linkCode=ll2&tag=chris0f25-21&linkId=0c478323327905f4cc1330d1913ee50f&gaOptInStatus=true&ref_=as_li_ss_tl) | |
 | Wire ferrules | optional, for the screw terminals | 9 per pedal | | | |
 | USB-C cable | ESP32 S3 to PC, also powers the PCB | 1 per pedal | | | |
 
 ### 🔥 Hardware Brake Resistor Module
-One module per rig supplies all servos. All parts are listed in the [Diy_Hardware_BrakeResistor](https://github.com/ChrGri/Diy_Hardware_BrakeResistor#-bill-of-materials-bom) repository.
+One module per rig supplies all servos. All parts are listed in the build guide of the [MKS module variant](https://github.com/ChrGri/Diy_Hardware_BrakeResistor/blob/main/docs/BuildGuide_MKS_Module.md) (recommended) or the [DIY MOSFET variant](https://github.com/ChrGri/Diy_Hardware_BrakeResistor/blob/main/docs/BuildGuide_DIY_MOSFET.md).
