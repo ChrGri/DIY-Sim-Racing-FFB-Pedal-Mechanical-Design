@@ -132,7 +132,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 ## 🔩 Screws, Nuts and Hardware
 
 <p align="center">
-  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x20 (use M5x12 instead), M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut" width="100%">
+  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x12, M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut" width="100%">
 </p>
 
 From left to right in the picture:
@@ -140,7 +140,7 @@ From left to right in the picture:
 | Part | Qty | Step |
 | :--- | :---: | :--- |
 | M5×20 countersunk screw | 6 | Step 5 |
-| M5×12 cylinder head screw (the picture still shows M5×20, which is too long) | 4 | Step 3 |
+| M5×12 cylinder head screw | 4 | Step 3 |
 | M5×25 cylinder head screw | 4 | Step 10 |
 | M5×30 cylinder head screw | 2 | Step 6 |
 | M5×40 cylinder head screw | 4 | Step 7 |
@@ -287,7 +287,7 @@ The stack from bottom to top is **extrusion → nut → adapter plate → rail �
   <img src="Images/build/step03c.png" alt="Step 3: section through the rail mounting screws" width="70%">
 </p>
 
-The section shows the correct seating: the screw head rests inside the rail, and the nut sits in the T-slot with its ball facing the slot opening. The renders still show the longer M5×20 screws.
+The section shows the correct seating: the screw head rests inside the rail, and the nut sits in the T-slot with its ball facing the slot opening.
 
 **Real build:**
 
