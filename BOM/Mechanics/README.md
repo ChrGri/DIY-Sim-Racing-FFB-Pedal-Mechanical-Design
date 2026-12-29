@@ -20,10 +20,9 @@ Print settings can be found [here](../../MechanicalDesign_11_20215/Build/Build_I
 | Upper loadcell arm adapter | TPE 83A | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | [Loadcell to pedal arm](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#loadcell-to-pedal-arm) |
 | Lower loadcell arm adapter (left + right, both in one file) | TPE 83A | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | [Loadcell arm to sled](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#loadcell-arm-to-sled) |
 | 3060 adapter plate | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/3060_adapter/JKK60_to_3060_adapter.stl) | [Mount rail to 3060 profile](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#mount-rail-to-3060-profile) |
-| Rail cover (one part, folded) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailCladding_fold.stl) | [Rail cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
-| Rail cover for the rail bellows (optional, replaces the rail cover) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailCladding_fold_bellows.stl) | [Rail bellows](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-bellows) |
-| Rail bellows, front (optional) | TPU 95A | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailBellows_front.stl) | [Rail bellows](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-bellows) |
-| Rail bellows, rear (optional) | TPU 95A | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailBellows_rear.stl) | [Rail bellows](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-bellows) |
+| Rail cover (one part, folded) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailCladding_fold_bellows.stl) | [Rail cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
+| Rail bellows, front (optional) | TPE 83A | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailBellows_front_no_webs.stl) | [Rail bellows](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-bellows) |
+| Rail bellows, rear (optional) | TPE 83A | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/RailBellows_rear_no_webs.stl) | [Rail bellows](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-bellows) |
 | 3060 end cover | PETG‑CF | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/3060EndCover/3060_cover.stl) | [Attach 3060 cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-3060-cover) |
 | PCB spacer | PETG‑CF | 2 | [STL](../../MechanicalDesign_11_20215/Build/STL/RailCover/PCBSpacer.stl) | [Attach PCB](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb) |
 | Heel rest (optional) | PETG‑CF | 1 | [STL](../../MechanicalDesign_11_20215/Build/STL/HeelRest/HeelRest.stl) or [tight contour STL](../../MechanicalDesign_11_20215/Build/STL/HeelRest/HeelRestTightContour.stl) | [Heel rest](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#heel-rest) |
@@ -63,7 +62,7 @@ Buy either the hardware bundle (**option A**) or the servo, rail and coupler sep
 | M2.5×6 mm countersunk screw | 4 more with the optional rail bellows | 4 | [link](https://amzn.to/3MEZUyP) | [link](https://s.click.aliexpress.com/e/_c3uZ3z3F) | [Rail cover](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#rail-side-covers) |
 | M4×16 mm cylinder head screw | | 4 | [link](https://amzn.to/4q5GSQA) | [link](https://s.click.aliexpress.com/e/_c3bxyxud) | [Attach servo to rail](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-servo-to-rail) |
 | M3×15 mm cylinder head screw | use M3×10 mm with the optional rail bellows | 2 | | | [Attach PCB](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb) |
-| M5×20 mm cylinder head screw | | 4 | [link](https://amzn.to/4j8jHD6) | [link](https://s.click.aliexpress.com/e/_c41gbyuD) | [Mount rail to 3060 profile](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#mount-rail-to-3060-profile) |
+| M5×12 mm cylinder head screw | M5×20 is too long and hits the bottom of the slot in the 3060 extrusion | 4 | | [link](https://s.click.aliexpress.com/e/_c41gbyuD) | [Mount rail to 3060 profile](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#mount-rail-to-3060-profile) |
 | M5×20 mm countersunk screw | ISO 10642 / DIN 7991, 90° head | 6 | | | [Side guards](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#side-guards) |
 | M5×25 mm cylinder head screw | | 4 | [link](https://amzn.to/4s0sBpY) | [link](https://s.click.aliexpress.com/e/_c41gbyuD) | [Loadcell arm to sled](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#loadcell-arm-to-sled) |
 | M5×30 mm cylinder head screw | | 2 | [link](https://amzn.to/4s0iC40) | [link](https://s.click.aliexpress.com/e/_c41gbyuD) | [Faceplate to pedal arm](../../MechanicalDesign_11_20215/Build/Build_Instructions.md#faceplate-to-pedal-arm) |
@@ -79,6 +78,5 @@ Buy either the hardware bundle (**option A**) or the servo, rail and coupler sep
 | Part | Info | Quantity | Primary link | Secondary link |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PETG‑CF filament | stiff parts with good layer bonding | 1 spool | [link](https://link.amazon/B04hdXFsW) | |
-| TPE 83A filament | load cell arm adapters, absorbs noise and vibration | 1 spool | [link](https://amzn.to/4oZeoHs) | |
-| TPU 95A filament | optional rail bellows, about 25 g | 1 spool | | |
+| TPE 83A filament | load cell arm adapters (absorbs noise and vibration) and optional rail bellows (about 25 g) | 1 spool | [link](https://amzn.to/4oZeoHs) | |
 | Countersink set | removes material for countersunk screws | 1 | [link](https://amzn.to/43wEfi0) | [link](https://s.click.aliexpress.com/e/_c3yAJXfL) |

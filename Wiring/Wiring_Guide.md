@@ -6,8 +6,8 @@ Do this step last, after the [PCB V8 is soldered](../Soldering_V8), the [hardwar
 > Only work on the wiring when the power supply and USB-C are unplugged.
 
 Where the PCB sits depends on your build:
-* **PCB on the rail cover:** the PCB V8 is in its case on the side of the rail cover ([step 12](../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb)). Wire it as described below.
-* **PCB in the driver cover:** the PCB V8 sits next to the servo driver under one lid ([step 15](../MechanicalDesign_11_20215/Build/Build_Instructions.md#driver-cover)). The servo signal and RS232 wires are soldered directly to the driver board there. The pin assignment is the same as below.
+* **PCB on the rail cover:** the PCB V8 is in its case on the side of the rail cover ([step 14, option A](../MechanicalDesign_11_20215/Build/Build_Instructions.md#pcb-on-rail-cover)). Wire it as described below.
+* **PCB in the driver cover:** the PCB V8 sits next to the servo driver under one lid ([step 14, option B](../MechanicalDesign_11_20215/Build/Build_Instructions.md#driver-cover)). The servo signal and RS232 wires are soldered directly to the driver board there. The pin assignment is the same as below.
 
 ## 📐 Wiring Diagram
 The complete wiring is shown below <br>
@@ -51,7 +51,7 @@ Connect 3 AWG 30 wires to the RS232 terminal and to the servo debug port connect
 ## 4️⃣ Servo Power
 The servo is powered directly from the [hardware brake resistor module](https://github.com/ChrGri/Diy_Hardware_BrakeResistor): PSU → SR5100 → DC IN of the MOSFET board → servo +Vdc / GND. Further pedals are connected in parallel to the same DC IN terminals. Follow the build guide in that repository.
 
-If you use the optional honeycomb PSU cover, the mains and DC wiring of the PSU is shown in [step 14](../MechanicalDesign_11_20215/Build/Build_Instructions.md#psu-cover).
+If you use the optional honeycomb PSU cover, the mains and DC wiring of the PSU is shown in [step 13](../MechanicalDesign_11_20215/Build/Build_Instructions.md#psu-cover).
 
 ## 5️⃣ First Power Up
 Power up the pedal in this order:

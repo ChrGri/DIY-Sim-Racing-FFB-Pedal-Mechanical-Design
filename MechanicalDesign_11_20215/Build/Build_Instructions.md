@@ -6,7 +6,11 @@ Step-by-step assembly of the 3D printed pedal, from the loose parts to the finis
   <img src="Images/render/hero.jpg" alt="Finished 3D printed FFB pedal, seen from the foot side" width="100%">
 </p>
 
-The pictures come from the CAD assembly. Exploded views show the order in which the parts go together, and section views show how a screw seats inside the parts. Photos of a real build follow at the end of the steps. They show an earlier version of the side guards and the rail covers and will be replaced. Purchase links are in the [mechanical BOM](../../BOM/Mechanics/README.md).
+**Real build:**
+
+<img src="Images/DSC00371.JPG" alt="Finished pedal with rail cover, driver cover and heel rest" width="49%"> <img src="Images/DSC00380.JPG" alt="Finished pedal seen from the side" width="49%">
+
+The pictures come from the CAD assembly. Exploded views show the order in which the parts go together, and section views show how a screw seats inside the parts. Photos of a real build follow at the end of the steps. The photos in steps 3, 9 and 13 show the current parts. The photos in the other steps show an earlier version of the side guards and the rail covers and will be replaced. Purchase links are in the [mechanical BOM](../../BOM/Mechanics/README.md).
 
 > [!NOTE]
 > This guide is provided exclusively for scientific and educational purposes. It is not intended for commercial use. Building and using the device is at your own risk. No warranty is given for accuracy, completeness, or safety; illegal or dangerous applications are expressly not intended or recommended.
@@ -52,8 +56,8 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | :--- | :--- |
 | [`CAD/DiyPedalAssemblyV3_BuildManual.sc`](CAD/DiyPedalAssemblyV3_BuildManual.sc) | SolidCraft assembly used for the renders in this guide, including all screws and nuts |
 | [`CAD/DiyPedalAssemblyV3_dilatation.step`](CAD/DiyPedalAssemblyV3_dilatation.step) | STEP export of this assembly for other CAD programs, without the PCB (see [PCB V8 STEP](../../Wiring/PcbV8/DiyFfbPedalPcbV8.step)) |
-| [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Rail cover, flat as printed |
-| [`CAD/RailCladding_fold_bellows.sc`](CAD/RailCladding_fold_bellows.sc), [`.step`](CAD/RailCladding_fold_bellows.step) | Rail cover with four more screw holes for the rail bellows, flat as printed |
+| [`CAD/RailCladding_fold_bellows.sc`](CAD/RailCladding_fold_bellows.sc), [`.step`](CAD/RailCladding_fold_bellows.step) | Rail cover, flat as printed, with four screw holes for the optional rail bellows |
+| [`CAD/RailCladding_fold.sc`](CAD/RailCladding_fold.sc), [`.step`](CAD/RailCladding_fold.step) | Earlier rail cover without the four holes for the rail bellows |
 | [`CAD/RailBellows.sc`](CAD/RailBellows.sc), [`.step`](CAD/RailBellows.step) | Front and rear rail bellows as printed (parameters: wall thickness `t`, distance between the layers `gap`, width `W`) |
 | [`CAD/HeelRest.sc`](CAD/HeelRest.sc), [`.step`](CAD/HeelRest.step) | Heel rest |
 | [`CAD/HeelRestTightContour.sc`](CAD/HeelRestTightContour.sc), [`.step`](CAD/HeelRestTightContour.step) | Heel rest, tight contour variant (narrower cup, outer sides follow the cup) |
@@ -71,7 +75,7 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 * **Base:** one 3060 aluminium extrusion, 400 mm long. It lies flat with the 60 mm side up.
 * **Linear rail:** a KK60 rail on a printed adapter plate at the rear of the extrusion.
 * **Rail cover:** one printed part, folded around the rail.
-* **Rail bellows (optional):** two bellows printed from TPU close the opening of the rail cover in front of and behind the load cell arm.
+* **Rail bellows (optional):** two bellows printed from TPE close the opening of the rail cover in front of and behind the load cell arm.
 * **Servo:** an iSV57T on the front of the rail, connected to the spindle with a coupler.
 * **Pedal arm:** turns on two screw bearings at the front of the extrusion.
 * **Faceplate:** screwed to the top of the pedal arm, with a side guard on each side.
@@ -94,10 +98,9 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | Load cell arm, front | [`Loadcell-Arm-Front.stl`](STL/LoadcellArm/Loadcell-Arm-Front.stl) | PETG‑CF | 1 |
 | Load cell arm, back | [`Loadcell-Arm-Back.stl`](STL/LoadcellArm/Loadcell-Arm-Back.stl) | PETG‑CF | 1 |
 | Rail adapter plate | [`JKK60_to_3060_adapter.stl`](STL/3060_adapter/JKK60_to_3060_adapter.stl) | PETG‑CF | 1 |
-| Rail cover (one part, folded) | [`RailCladding_fold.stl`](STL/RailCover/RailCladding_fold.stl) | PETG‑CF | 1 |
-| Rail cover for the rail bellows (optional, replaces the rail cover) | [`RailCladding_fold_bellows.stl`](STL/RailCover/RailCladding_fold_bellows.stl) | PETG‑CF | 1 |
-| Rail bellows, front (optional) | [`RailBellows_front.stl`](STL/RailCover/RailBellows_front.stl) or, without cut-off webs, [`RailBellows_front_no_webs.stl`](STL/RailCover/RailBellows_front_no_webs.stl) | TPU 95A | 1 |
-| Rail bellows, rear (optional) | [`RailBellows_rear.stl`](STL/RailCover/RailBellows_rear.stl) or, without cut-off webs, [`RailBellows_rear_no_webs.stl`](STL/RailCover/RailBellows_rear_no_webs.stl) | TPU 95A | 1 |
+| Rail cover (one part, folded) | [`RailCladding_fold_bellows.stl`](STL/RailCover/RailCladding_fold_bellows.stl) | PETG‑CF | 1 |
+| Rail bellows, front (optional) | [`RailBellows_front_no_webs.stl`](STL/RailCover/RailBellows_front_no_webs.stl) | TPE 83A | 1 |
+| Rail bellows, rear (optional) | [`RailBellows_rear_no_webs.stl`](STL/RailCover/RailBellows_rear_no_webs.stl) | TPE 83A | 1 |
 | Extrusion end cover | [`3060_cover.stl`](STL/3060EndCover/3060_cover.stl) | PETG‑CF | 2 |
 | Upper load cell arm adapter | [`8mmUpperAdapter v4.stl`](STL/UpperLoadcellArmAdapter/8mmUpperAdapter%20v4.stl) | TPE 83A | 2 |
 | Lower load cell arm adapter (left + right, both in one file) | [`8mmLowerAdapter_v3.stl`](STL/LowerLoadcellArmAdapter/8mmLowerAdapter_v3.stl) | TPE 83A | 2 |
@@ -122,14 +125,14 @@ The honeycomb cells have sloped walls and print without support. Above the coupl
 | :--- | :--- | :--- |
 | [PETG‑CF](https://link.amazon/B04hdXFsW) | all parts except the load cell arm adapters. The carbon fiber particles make the parts very stiff, and PETG provides good layer bonding while offering better heat resistance than PLA. | 10 perimeters, 10 top/bottom layers, 20% infill, 270 °C hotend, 70 °C bed |
 | [TPE 83A](https://amzn.to/4oZeoHs) | load cell arm adapters. Absorbs system noise and vibration. | 4 perimeters, 0 top/bottom layers, 90% infill, 250 °C hotend, 70 °C bed |
-| TPU 95A | rail bellows (optional) | 0.8 mm walls (two 0.4 mm lines), no support, temperatures as given by the filament manufacturer |
+| [TPE 83A](https://amzn.to/4oZeoHs) | rail bellows (optional) | 0.8 mm walls (two 0.4 mm lines), no support, 250 °C hotend, 70 °C bed |
 
 ---
 
 ## 🔩 Screws, Nuts and Hardware
 
 <p align="center">
-  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x20, M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut" width="100%">
+  <img src="Images/build/fasteners.png" alt="Screws and nuts from left to right: M5x20 countersunk, M5x20 (use M5x12 instead), M5x25, M5x30, M5x40, M4x16, 3.5x30, 3.5x20, M2.5x6, M5 spring nut, M6 spring nut" width="100%">
 </p>
 
 From left to right in the picture:
@@ -137,7 +140,7 @@ From left to right in the picture:
 | Part | Qty | Step |
 | :--- | :---: | :--- |
 | M5×20 countersunk screw | 6 | Step 5 |
-| M5×20 cylinder head screw | 4 | Step 3 |
+| M5×12 cylinder head screw (the picture still shows M5×20, which is too long) | 4 | Step 3 |
 | M5×25 cylinder head screw | 4 | Step 10 |
 | M5×30 cylinder head screw | 2 | Step 6 |
 | M5×40 cylinder head screw | 4 | Step 7 |
@@ -158,14 +161,14 @@ Also needed:
 | PTFE tape | 1 | Step 1 |
 | Screw bearing JS695-13-5C3L8M6 | 2 | Step 8 |
 | M6×12×1.6 flat washer | 2 | Step 8 |
-| M3×15 cylinder head screw (M3×10 with the [rail bellows](#rail-bellows)) | 2 | Step 12 |
+| M3×15 cylinder head screw (M3×10 with the [rail bellows](#rail-bellows)) | 2 | Step 14, option A |
 
 ---
 
 ## 🧰 Before You Start
 
 * **Print all parts first.** The settings are in [Print Settings](#print-settings).
-* **Electronics first:** Solder the [PCB V8](../../Soldering_V8) before you start. It is mounted in step 12 (or step 15). The wiring follows after the mechanics in the [wiring guide](../../Wiring/Wiring_Guide.md).
+* **Electronics first:** Solder the [PCB V8](../../Soldering_V8) before you start. It is mounted in step 14. The wiring follows after the mechanics in the [wiring guide](../../Wiring/Wiring_Guide.md).
 * **Spring ball nuts:** a small sprung ball holds the nut in place in the slot, so it does not slide while you fit the part. Slide the nut in from the end of the extrusion.
 * **Self-cut threads:** the faceplate has Ø 4.7 mm holes without a thread. The M5 screws cut their own thread into the plastic. Stop turning as soon as the screw is firm, or the thread will strip.
 * **Tools:** hex keys for M4, M5 and M8 screws, screwdrivers that match the M2.5 countersunk screws and the 3.5 mm screws (the drive depends on the screws you buy), a countersink, a vice or a flat piece of wood to press in the bearings.
@@ -267,25 +270,30 @@ To check the coupler later (with the [rail cover](#rail-side-covers) mounted, lo
 | 3060 extrusion, 400 mm | 1 |
 | `JKK60_to_3060_adapter` (printed) | 1 |
 | 3030 M5 spring ball nut | 4 |
-| M5×20 cylinder head screw | 4 |
+| M5×12 cylinder head screw | 4 |
+
+> [!IMPORTANT]
+> Use **M5×12** screws. An M5×20 screw is too long: it hits the bottom of the slot in the 3060 extrusion before the rail is tight.
 
 The stack from bottom to top is **extrusion → nut → adapter plate → rail → screw**.
 
 1. Slide four M5 nuts into the two slots on the 60 mm side of the extrusion, two in each slot. Measured from the front end of the extrusion, the nut centres sit at 250 mm and 350 mm.
 2. Lay the adapter plate on the extrusion and put the rail on the plate. The servo points towards the front end.
 3. Turn the coupler by hand until the sled sits in the middle of the rail. The four mounting holes are in the rail floor, and this position keeps the sled clear of all of them.
-4. Drop an M5×20 screw into each counterbored hole in the rail. It passes through the rail floor and the plate into the nut.
+4. Drop an M5×12 screw into each counterbored hole in the rail. It passes through the rail floor and the plate into the nut.
 5. Tighten all four screws crosswise.
 
 <p align="center">
   <img src="Images/build/step03c.png" alt="Step 3: section through the rail mounting screws" width="70%">
 </p>
 
-The section shows the correct seating: the screw head rests inside the rail, and the nut sits in the T-slot with its ball facing the slot opening.
+The section shows the correct seating: the screw head rests inside the rail, and the nut sits in the T-slot with its ball facing the slot opening. The renders still show the longer M5×20 screws.
 
 **Real build:**
 
 <img src="Images/DSC00216.JPG" alt="Step 3: real build" width="49%"> <img src="Images/DSC00218.JPG" alt="Step 3: real build" width="49%">
+
+<img src="Images/DSC00373.JPG" alt="Step 3: M5x12 screw on a hex key, the caliper shows a thread length of 11.5 mm" width="49%">
 
 ---
 
@@ -421,60 +429,57 @@ The stack from the outside to the inside is **screw bearing → pedal arm → wa
 
 | Parts | Qty |
 | :--- | :---: |
-| `RailCladding_fold` (printed) | 1 |
+| `RailCladding_fold_bellows` (printed) | 1 |
 | M2.5×6 countersunk screw | 4 |
 
 > [!IMPORTANT]
 > * Fit the cover **before** the load cell arm is mounted on the sled in [step 10](#loadcell-arm-to-sled). It goes over the sled from above.
 > * The coupler stays visible through the honeycomb in the top, but it can no longer be reached. Check that the coupler is tight, both [marks](#mark-the-coupler) are drawn and the sled sits in the middle of the rail.
 
-The cover is printed flat as one part, with the honeycomb facing up (right picture). It needs a print bed of at least 220 × 165 mm. The two grooves on the underside are the hinges.
+The cover is printed flat as one part, with the honeycomb facing up (right picture). It needs a print bed of at least 220 × 165 mm. The two grooves on the underside are the hinges. The top has four countersunk holes for the optional [rail bellows](#rail-bellows). Without the bellows they stay empty. If you want the bellows, screw them to the cover before you fold it.
 
 1. Fold both sides down along the grooves, away from the honeycomb, until they are at 90° to the top. Bend slowly, the hinge is only 0.4 mm thick. If the material is brittle, warm the hinge first.
 2. Put the cover over the rail from above. The sled sits in the large opening.
 3. Screw two M2.5×6 countersunk screws through each side into the threaded holes in the side of the rail.
 
-**Real build** (with the earlier two-part side covers):
+**Real build:**
 
-<img src="Images/DSC00241.JPG" alt="Step 9: real build" width="49%"> <img src="Images/DSC00242.JPG" alt="Step 9: real build" width="49%">
+<img src="Images/DSC00378.JPG" alt="Step 9: rail cover with rail bellows on the pedal, seen from above" width="49%"> <img src="Images/DSC00379.JPG" alt="Step 9: rail cover lifted, the front and rear bellows lie on the sled" width="49%">
 
 <a id="rail-bellows"></a>
 ### Rail bellows (optional)
 
 <img src="Images/build/step09b.png" alt="Rail bellows mounted: the opening of the rail cover is closed in front of and behind the load cell arm adapters" width="49%"> <img src="Images/build/step09c.png" alt="Rail bellows as printed, standing on the side" width="49%">
 
-Two flexible bellows close the opening above the rail, one in front of the lower load cell arm adapters and one behind them. They fold and stretch with the sled over its full 60 mm travel and help to keep dirt away from the spindle.
+Two flexible bellows close the opening above the rail, one in front of the lower load cell arm adapters and one behind them. They fold and stretch with the sled over its full 60 mm travel and help to keep dirt away from the spindle. They are screwed to the rail cover, so you can add them later.
 
 > [!NOTE]
-> This part is new. The fit, force and strain were checked in CAD and by calculation, but the bellows have not been tested on a pedal yet. A first version without webs was too wobbly to print. The calculation gives at most about 5 N extra force on the sled per bellows.
+> The fit, force and strain were checked in CAD and by calculation, and the bellows have been fitted to a pedal (photos below). The calculation was done for the stiffer TPU 95A and gives at most about 5 N extra force on the sled per bellows. With the softer TPE 83A the force is lower.
 
 | Parts | Qty |
 | :--- | :---: |
-| `RailBellows_front` (TPU, printed), 13 layers | 1 |
-| `RailBellows_rear` (TPU, printed), 11 layers | 1 |
-| `RailCladding_fold_bellows` (printed), replaces `RailCladding_fold` | 1 |
+| `RailBellows_front_no_webs` (TPE, printed), 13 layers | 1 |
+| `RailBellows_rear_no_webs` (TPE, printed), 11 layers | 1 |
 | M2.5×6 countersunk screw | 4 |
 
-**Print:** TPU 95A, 0.8 mm walls (two 0.4 mm lines), no support. The STL files already stand on their side, so the folds run along the printed lines. Do not turn them. Print slowly (about 20 to 30 mm/s) and use a brim.
+**Print:** [`RailBellows_front_no_webs.stl`](STL/RailCover/RailBellows_front_no_webs.stl) and [`RailBellows_rear_no_webs.stl`](STL/RailCover/RailBellows_rear_no_webs.stl) in TPE 83A (the same filament as the load cell arm adapters), 0.8 mm walls (two 0.4 mm lines), no support. The STL files already stand on their side, so the folds run along the printed lines. Do not turn them. Print slowly (about 20 mm/s) and use a brim. After the print, stretch the bellows by hand until all folds open freely. The layers are only 0.6 mm apart and can stick together with a little stringing. If they are fused, increase the parameter `gap` in the CAD file.
 
-**Cut-off webs:** four thin webs on each side hold the folds together, so the top does not wobble during the print. The narrow rib at the end of the tongue does the same for the tongue. Remove them after the print:
+**Older rail cover:** if you already have a `RailCladding_fold` without the four holes, drill them: Ø 2.9 mm, 20 mm to the left and right of the centre line, two holes 60 mm from the front edge and two holes 12.7 mm from the rear edge. Countersink them from above.
 
-* Cut each web off along the tips of the folds with a sharp knife or flush cutters. Do not cut into the folds. Trim the ends of the webs flush with the thick bar.
-* Cut the rib off with scissors, so that the tongue is 27 mm long, measured from the last fold.
-* Stretch the bellows by hand until all folds open freely. The layers are only 0.6 mm apart and can stick together with a little stringing. If they are fused, increase the parameter `gap` in the CAD file.
-
-**Without webs:** [`RailBellows_front_no_webs.stl`](STL/RailCover/RailBellows_front_no_webs.stl) and [`RailBellows_rear_no_webs.stl`](STL/RailCover/RailBellows_rear_no_webs.stl) are the same bellows without the webs and the rib, so there is nothing to cut off. The layers stand free during the print and can wobble at the top. Print them at about 20 mm/s with a brim. If the top still wobbles, use the version with webs.
-
-**Rail cover:** `RailCladding_fold_bellows` is the same cover with four more countersunk holes in the top. You can also drill them into a cover you already have: Ø 2.9 mm, 20 mm to the left and right of the centre line, two holes 60 mm from the front edge and two holes 12.7 mm from the rear edge. Countersink them from above.
-
-1. Remove the cut-off webs and the rib from both bellows, if you printed the version with webs. Fold the cover as described above. Put the thick bar of each bellows under the top of the cover, with the pilot holes facing up. The front bellows goes to the honeycomb end, the rear bellows to the closed end. The flat tongues point to each other.
-2. Screw each bellows to the cover from above with two M2.5×6 screws. They cut their own thread into the TPU, so tighten them only gently.
-3. Put the cover over the rail and fasten its sides as described above. Lay both tongues flat on the sled, with their holes above the threaded holes of the sled.
+1. Lay the cover flat with the honeycomb facing down. Put the thick bar of each bellows on the top of the cover, with the pilot holes over the countersunk holes. The front bellows goes to the honeycomb end, the rear bellows to the closed end. The flat tongues point to each other.
+2. Screw each bellows to the cover from the honeycomb side with two M2.5×6 screws. They cut their own thread into the TPE, so tighten them only gently.
+3. Fold the cover as described above. Put it over the rail and fasten its sides. Lay both tongues flat on the sled, with their holes above the threaded holes of the sled.
 4. In [step 10](#loadcell-arm-to-sled), put the lower adapters on top of the tongues. The same four M5×25 screws hold the adapters and the tongues. The adapters sit 1 mm higher than without the bellows.
 5. Before you switch the pedal on, push it slowly by hand over the full travel. The bellows must fold without getting caught.
 
 > [!IMPORTANT]
-> If the PCB is mounted on the rail cover ([step 12](#attach-pcb)), use **M3×10** screws instead of M3×15. The longer screws stick out about 5 mm inside the cover and hit the front bellows.
+> If the PCB is mounted on the rail cover ([step 14, option A](#pcb-on-rail-cover)), use **M3×10** screws instead of M3×15. The longer screws stick out about 5 mm inside the cover and hit the front bellows.
+
+**Real build:**
+
+<img src="Images/DSC00374.JPG" alt="Rail cover flat with the honeycomb facing up, the two bellows and the four M2.5 screws" width="49%"> <img src="Images/DSC00375.JPG" alt="Bellows screwed to the flat cover, seen from the honeycomb side" width="49%">
+
+<img src="Images/DSC00376.JPG" alt="Bellows screwed to the flat cover, seen from the inside" width="49%"> <img src="Images/DSC00377.JPG" alt="Cover with the bellows, sides folded down" width="49%">
 
 ---
 
@@ -513,29 +518,10 @@ Push one cover onto each end of the extrusion.
 
 ---
 
-<a id="attach-pcb"></a>
-## Step 12 — PCB
-
-<img src="Images/build/step12a.png" alt="Step 12: spacers, PCB V8 and case in front of the rail cover" width="49%"> <img src="Images/render/pcb.jpg" alt="Step 12: PCB V8 case mounted on the rail cover" width="49%">
-
-| Parts | Qty |
-| :--- | :---: |
-| `PCBSpacer` (printed) | 2 |
-| PCB V8 case (printed) | 1 |
-| M3×15 cylinder head screw (M3×10 with the [rail bellows](#rail-bellows)) | 2 |
-
-The PCB V8 is mounted on the side of the rail cover with the PCB spacer. Solder it first as described in the [PCB V8 guide](../../Soldering_V8). The wires are connected later, see the [wiring guide](../../Wiring/Wiring_Guide.md).
-
-The PCB V8 case covers the PCB on the rail. It has slots for screwdriver access to the screw terminals, an opening for the USB port and a hole for the status LED. The CAD model can be found [here](../../CAD/JKK_rail_chris/KK60_Cover_PCB_V8.solidcraft) ([STEP](../../CAD/JKK_rail_chris/PCB_Case_V8.step)).
-
-<img src="../../Soldering_V8/img/pcb_v8_mounted_top.jpg" alt="Step 12: PCB V8 mounted on the rail" width="49%">
-
----
-
 <a id="heel-rest"></a>
-## Step 13 — Heel Rest (Optional)
+## Step 12 — Heel Rest (Optional)
 
-<img src="Images/build/step13a.png" alt="Step 13: heel rest and four screws in front of the pedal arm" width="49%"> <img src="Images/build/step13b.png" alt="Step 13: finished pedal with heel rest" width="49%">
+<img src="Images/build/step13a.png" alt="Step 12: heel rest and four screws in front of the pedal arm" width="49%"> <img src="Images/build/step13b.png" alt="Step 12: finished pedal with heel rest" width="49%">
 
 | Parts | Qty |
 | :--- | :---: |
@@ -556,10 +542,16 @@ It has two advantages:
 4. Put the four screws through the round openings inside the heel rest and screw them into the same holes until they are firm. On `HeelRestTightContour` the lower openings are longer tunnels, so you need a screwdriver with a shaft of at least 50 mm and at most 7 mm diameter.
 5. Move the pedal by hand over the full travel. The heel rest must not touch the extrusion.
 
+**Real build:**
+
+<img src="Images/DSC00382.JPG" alt="Step 12: HeelRestTightContour in front, HeelRest mounted on the pedal arm" width="49%"> <img src="Images/DSC00383.JPG" alt="Step 12: HeelRest in front, HeelRestTightContour mounted on the pedal arm" width="49%">
+
+<img src="Images/DSC00385.JPG" alt="Step 12: pedal with HeelRestTightContour seen from the side, honeycomb on the outer side" width="49%">
+
 ---
 
 <a id="psu-cover"></a>
-## Step 14 — Foldable Honeycomb PSU Cover (Optional)
+## Step 13 — Foldable Honeycomb PSU Cover (Optional)
 
 <img src="Images/psu/psu_hero.jpg" alt="Finished foldable PSU cover on the rig, with the fan behind the open honeycomb" width="100%">
 
@@ -634,8 +626,37 @@ Two cables go through the terminal end: the mains cable, and the DC cable to the
 
 ---
 
+<a id="attach-pcb"></a>
+## Step 14 — PCB
+
+Solder the PCB V8 first as described in the [PCB V8 guide](../../Soldering_V8). It can be mounted in two ways. Choose **one** of the two options:
+
+| | Option A — PCB case on the rail cover | Option B — Driver cover with PCB bay |
+| :--- | :--- | :--- |
+| Where the PCB sits | in its own case on the side of the rail cover | on top of the motor, under one lid with the servo driver |
+| Servo driver | stays as it is | is opened, its frame is cut and wires are soldered to its driver board |
+| Printed parts | `PCBSpacer` (2), PCB V8 case | `DriverCoverPcbTop`, `DriverCoverMotorBracket`, `DriverCoverPcbLid`, `DriverCoverPcbLidText` |
+| Instructions | [Option A](#pcb-on-rail-cover) | [Option B](#driver-cover) |
+
+<a id="pcb-on-rail-cover"></a>
+### Option A — PCB Case on the Rail Cover
+
+<img src="Images/build/step12a.png" alt="Step 14, option A: spacers, PCB V8 and case in front of the rail cover" width="49%"> <img src="Images/render/pcb.jpg" alt="Step 14, option A: PCB V8 case mounted on the rail cover" width="49%">
+
+| Parts | Qty |
+| :--- | :---: |
+| `PCBSpacer` (printed) | 2 |
+| PCB V8 case (printed) | 1 |
+| M3×15 cylinder head screw (M3×10 with the [rail bellows](#rail-bellows)) | 2 |
+
+The PCB V8 is mounted on the side of the rail cover with the PCB spacer. The wires are connected later, see the [wiring guide](../../Wiring/Wiring_Guide.md).
+
+The PCB V8 case covers the PCB on the rail. It has slots for screwdriver access to the screw terminals, an opening for the USB port and a hole for the status LED. The CAD model can be found [here](../../CAD/JKK_rail_chris/KK60_Cover_PCB_V8.solidcraft) ([STEP](../../CAD/JKK_rail_chris/PCB_Case_V8.step)).
+
+<img src="../../Soldering_V8/img/pcb_v8_mounted_top.jpg" alt="Step 14, option A: PCB V8 mounted on the rail" width="49%">
+
 <a id="driver-cover"></a>
-## Step 15 — Driver Cover with PCB Bay (Optional)
+### Option B — Driver Cover with PCB Bay
 
 <img src="Images/pcb_cover/pcb_cover_hero.jpg" alt="Pedal on the rig with the driver cover: servo driver and PCB V8 under one lid on top of the motor" width="100%">
 
@@ -649,7 +670,7 @@ Two cables go through the terminal end: the mains cable, and the DC cable to the
 | M3×8 cylinder head screw, for the PCB V8 | 2 |
 | Thin stranded wire, for the servo signals | 9 pieces |
 
-The printed cover replaces the plastic cover of the servo driver and the black plastic frame between the motor and the heat sink. It has the same shape as the original cover, only longer, and the PCB V8 sits in the front part on top of the motor. The wires between the servo and the PCB stay inside the cover. With this cover the PCB V8 case and the PCB spacers from step 12 are not needed.
+The printed cover replaces the plastic cover of the servo driver and the black plastic frame between the motor and the heat sink. It has the same shape as the original cover, only longer, and the PCB V8 sits in the front part on top of the motor. The wires between the servo and the PCB stay inside the cover. With this cover the PCB V8 case and the PCB spacers from option A are not needed.
 
 The cover is printed in three parts:
 
@@ -661,7 +682,7 @@ The cover is printed in three parts:
 > * Switch off the 36 V supply and unplug the servo and the USB cable before you open the servo driver. Wait a few minutes until all LEDs are off.
 > * Opening the servo driver, cutting its frame and soldering on the driver board is at your own risk and may void its warranty. The original frame cannot be used again after it is cut.
 
-### Take the Servo Driver Apart
+#### Take the Servo Driver Apart
 
 In the photos, **red** circles are screws you take out, **green** circles are screws you put back in, **yellow** circles are screws that stay where they are.
 
@@ -682,7 +703,7 @@ In the photos, **red** circles are screws you take out, **green** circles are sc
 
 The photo on the right shows a trial fit: the driver board plugged onto the pins of the power board, before the heat sink goes back on. It shows where the board will sit later in the top part.
 
-### Fit the Motor Bracket
+#### Fit the Motor Bracket
 
 7. Slide the printed motor bracket over the motor wires through the slot in its bottom bar and set it onto the end of the motor. Screw it on with the frame screw from step 5.
 
@@ -693,7 +714,7 @@ The photo on the right shows a trial fit: the driver board plugged onto the pins
 
 <img src="Images/pcb_cover/servo_09_heatsink_back.jpg" alt="Heat sink back on the motor bracket, the four side screws marked green" width="49%">
 
-### Prepare the PCB V8
+#### Prepare the PCB V8
 
 Solder the PCB V8 as described in the [PCB V8 guide](../../Soldering_V8). The expansion terminal is not needed for the pedal and can stay empty.
 
@@ -702,7 +723,7 @@ Solder the PCB V8 as described in the [PCB V8 guide](../../Soldering_V8). The ex
 > [!IMPORTANT]
 > Flash the firmware over USB **before** you connect the 36 V supply for the first time. The same note is printed on the back of the PCB.
 
-### Wire the Servo Driver to the PCB
+#### Wire the Servo Driver to the PCB
 
 10. Solder nine wires to the back of the driver board from step 1: three to the pins of the RS232 connector and six to the pins of the signal connector. Make them long enough that both boards can lie next to each other as in the photos below. Cut the ends short and check that no solder joint touches the next one.
 
@@ -729,7 +750,7 @@ RX and TX are crossed. In the photo of the back, the RS232 pins from top to bott
 > [!IMPORTANT]
 > Some colours are used more than once, and red is **GND** on the RS232 connector. Check every wire with a multimeter from the servo connector to the PCB terminal before you switch on the supply.
 
-### Insert the Boards
+#### Insert the Boards
 
 <img src="Images/pcb_cover/pcb_cover_05_wired.jpg" alt="Servo driver board and PCB V8 connected with nine wires" width="49%"> <img src="Images/pcb_cover/servo_10_boards.jpg" alt="Both boards in the top part, the lid next to it" width="49%">
 
@@ -737,7 +758,7 @@ RX and TX are crossed. In the photo of the back, the RS232 pins from top to bott
 13. Screw the PCB V8 to the two domes with the two M3×8 screws.
 14. Lay the wires under the PCB and into the space next to the screw terminals. They must not stick out over the side walls.
 
-### Mount the Cover and Connect the Load Cell
+#### Mount the Cover and Connect the Load Cell
 
 15. Put the top part on the motor. Push the pins of the driver board straight into the sockets of the power board, without bending them.
 16. Screw the top part in with the two original screws at the ends of the rails.
@@ -758,7 +779,7 @@ RX and TX are crossed. In the photo of the back, the RS232 pins from top to bott
 
 The wire colours differ between load cells. Check the label or the datasheet of your load cell.
 
-### Close the Cover
+#### Close the Cover
 
 <img src="Images/pcb_cover/servo_12_lid.jpg" alt="Closed lid with the five lid screws marked green" width="40%"> <img src="Images/pcb_cover/servo_13_done.jpg" alt="Finished pedal with the closed driver cover on top of the motor" width="58%">
 
@@ -766,7 +787,7 @@ The wire colours differ between load cells. Check the label or the datasheet of 
 19. Screw the lid on with the five M3×6 countersunk screws. In the photo the screw in the middle (3) is not in yet.
 20. Coil up the rest of the load cell cable and fix it with a cable tie. Move the pedal by hand over the full travel: the cable must not be pulled or pinched.
 
-### Plug In
+#### Plug In
 
 <img src="Images/pcb_cover/pcb_cover_10_plugged.jpg" alt="Cover with the 36 V plug in the servo, the USB-C cable at the front and the status LED window" width="100%">
 
