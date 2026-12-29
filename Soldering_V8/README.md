@@ -113,5 +113,5 @@ If you don't have 5 or 6 pin terminals, combine 2 and 3 pin blocks.
 
 ### 6️⃣ Next Steps
 The PCB is ready. Do not connect anything yet:
-1. **Mechanics:** Build the pedal as described in the [mechanical assembly](../MechanicalDesign_11_20215/Build/Build_Instructions.md). The PCB is mounted on the rail cover in [step 12](../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb), or in the optional driver cover in [step 15](../MechanicalDesign_11_20215/Build/Build_Instructions.md#driver-cover).
+1. **Mechanics:** Build the pedal as described in the [mechanical assembly](../MechanicalDesign_11_20215/Build/Build_Instructions.md). The PCB is mounted in [step 14](../MechanicalDesign_11_20215/Build/Build_Instructions.md#attach-pcb): on the rail cover (option A) or in the driver cover (option B).
 2. **Wiring:** Connect the load cell, the servo and the power supply as described in the [wiring guide](../Wiring/Wiring_Guide.md). It also shows the order for the first power up.
