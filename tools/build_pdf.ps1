@@ -23,6 +23,7 @@ $chapters = @(
   @{ File = "README.md";                                         Title = "🏁 Overview" },
   @{ File = "BOM\Mechanics\README.md";                           Title = "📦 Mechanical BOM" },
   @{ File = "BOM\Electronics\README.md";                         Title = "📦 Electronics BOM" },
+  @{ File = "BOM\Costs\README.md";                               Title = "💶 Cost Overview" },
   @{ File = "PcbOrder\README.md";                                Title = "🧾 Order PCB" },
   @{ File = "Soldering_V8\README.md";                            Title = "🔌 Electronics Assembly (PCB V8)" },
   @{ File = $null;                                               Title = "🔥 Hardware Brake Resistor" },

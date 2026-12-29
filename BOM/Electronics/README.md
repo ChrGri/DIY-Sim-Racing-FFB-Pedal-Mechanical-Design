@@ -1,5 +1,5 @@
 # 📦 Bill of Materials (BOM)
-Given prices are just indicators. Sellers regularly offer discounted prices, e.g. I paid for the iSV57 60€, for the linear rail 46€.
+Given prices are just indicators. Sellers regularly offer discounted prices, e.g. I paid for the iSV57 60€, for the linear rail 46€. A summary of the expected costs can be found in the [cost overview](../Costs/README.md).
 
 Disclosure: Some of the links below are affiliate links, which means we may receive a commission at no cost to you if you make a purchase. By using the provided links, you help me buy tools or hardware for further investigations.
 

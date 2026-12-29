@@ -89,7 +89,9 @@ The project is divided into multiple repositories. This repository describes how
 
 ## 📦 Bill of Materials (BOM)
 
-The price of one pedal is about 250€-400€.
+The parts for one pedal cost about **410 €**, a set of two about **635 €** (prices as of December 2026, without shipping).
+
+* [Cost overview](BOM/Costs/README.md)
 * [Electronics BOM](BOM/Electronics/README.md)
 * [Mechanical BOM](BOM/Mechanics/README.md)
 
